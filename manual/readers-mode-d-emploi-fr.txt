@@ -1,6 +1,6 @@
 # Mode d'emploi — Les applications Reader's et les autres applications de gallaz.ch/apps
 
-Édition du 4 décembre 2026 · gallaz.ch/apps
+Édition du 9 décembre 2026 · gallaz.ch/apps
 
 
 <!-- Avant de commencer -->
@@ -1432,6 +1432,23 @@ Ajoutez un widget à la manière de votre lanceur et choisissez **Reader's Calen
 - Téléphone : **⋯** › le nom du prochain thème de couleurs (**blanc sur noir**, **noir sur blanc**, puis **lavande**, **sauge**, **nordique**, **terracotta**, **coquette**, **militante**, **torride**, **nature** ; chaque toucher passe au suivant).
 - Ordinateur : Ctrl+T passe au thème de couleurs suivant (**blanc sur noir**, **noir sur blanc**, puis **lavande**, **sauge**, **nordique**, **terracotta**, **coquette**, **militante**, **torride**, **nature**, et on recommence), Ctrl+= et Ctrl+- changent la taille du texte. Avec un thème de couleurs, les lignes, les menus et les invites deviennent des cartes arrondies ; les deux encres restent du texte sur la page.
 
+### Demander à l'assistant (taper ou dicter une instruction)
+
+L'assistant est Claude, d'Anthropic. Vous lui dites quoi faire en une phrase — « dentiste jeudi à 14 h », « qu'ai-je la semaine prochaine ? », « déplace le dentiste à vendredi », « supprime le yoga de mardi seulement » — et il le fait dans vos agendas.
+
+1. La première fois, activez-le : dans les **réglages**, touchez la ligne **assistant** pour la passer de « non » à « oui » (sur l'ordinateur, de « désactivé » à « activé »). Tant qu'il n'est pas activé, l'assistant n'apparaît nulle part ailleurs.
+2. Sur le téléphone : menu **⋯**, puis **assistant**. Sur l'ordinateur : **assistant** dans la colonne de gauche, ou Ctrl+I ; la fenêtre de l'assistant reste ouverte à côté du calendrier.
+3. Tapez l'instruction, ou touchez **dicter**, parlez, puis **arrêter et mettre par écrit** : vos mots arrivent dans le champ, où vous pouvez les corriger.
+4. **envoyer**.
+
+Un événement créé l'est tout de suite et s'affiche dans la conversation. Une modification ou une suppression est d'abord montrée — l'événement, ce qui change — et attend votre réponse : **oui**, **oui à tout** (pour le reste de cette demande) ou **non**. Pour un événement qui se répète, l'assistant demande s'il s'agit de celui-ci, des suivants ou de toute la série quand votre phrase ne le dit pas.
+
+Ce qu'il faut avant la première fois :
+
+- Sur l'ordinateur, le plus simple est Claude Code (la commande `claude`, connectée à votre abonnement Claude) : s'il est installé, l'assistant passe par lui, sans clé. Sinon, ou si vous le préférez, une clé d'API Anthropic (payée à l'usage), à saisir dans les réglages sous **assistant**.
+- Sur le téléphone, une clé d'API Anthropic, à saisir dans les réglages (**clé d'API de l'assistant**).
+- Pour dicter : sur le téléphone, la première dictée propose de télécharger le modèle de parole (environ 190 Mo, une fois) ; sur l'ordinateur, il faut le module Python faster-whisper.
+
 ## Réglages
 
 ### Sur le téléphone
@@ -1520,6 +1537,10 @@ Désinstaller le programme laisse ce fichier en place ; supprimez-le vous-même
 **exporter les identifiants…** écrit vos comptes (serveur, identifiant, mot de passe, flux, accès et connexion Google) dans un fichier. Reader's Calendar, Reader's Tasks et Reader's Notes peuvent partager le même fichier, chacun dans sa partie : exporter dans un fichier existant le complète. L'apparence et les autres réglages n'y figurent pas.
 
 Le fichier contient vos mots de passe en clair. Transportez-le sur une clé USB ou dans votre propre dossier cloud, pas par courriel, et supprimez-le une fois importé.
+
+### L'assistant
+
+L'assistant est la seule partie de l'app qui envoie quelque chose à un tiers, et seulement quand vous lui donnez une instruction : le texte de l'instruction, et les événements qu'il lit pour y répondre (titres, dates, lieux, notes, noms d'agendas), partent chez Anthropic — par Claude Code avec votre abonnement, ou avec votre clé d'API. Il n'a aucun autre outil : ni web, ni fichiers. Une dictée est mise par écrit sur votre appareil ; le son ne part nulle part et n'est pas gardé. Sur le téléphone, la clé d'API reste hors des sauvegardes Android ; sur l'ordinateur, elle est dans le fichier de configuration, lisible par vous seul.
 
 ## Avec les autres apps
 

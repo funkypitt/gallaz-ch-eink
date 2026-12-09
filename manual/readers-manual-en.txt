@@ -1,6 +1,6 @@
 # User manual — The Reader's apps and the other apps of gallaz.ch/apps
 
-Edition of 4 December 2026 · gallaz.ch/apps
+Edition of 9 December 2026 · gallaz.ch/apps
 
 
 <!-- Before you start -->
@@ -1432,6 +1432,23 @@ Use your launcher's way of adding a widget and choose **Reader's Calendar · nex
 - Phone: **⋯** › the name of the next colour theme (**white on black**, **black on white**, then **lavender**, **sage**, **nordic**, **terracotta**, **coquette**, **activist**, **sultry**, **nature**; each tap moves to the next).
 - Computer: Ctrl+T moves to the next colour theme (**white on black**, **black on white**, then **lavender**, **sage**, **nordic**, **terracotta**, **coquette**, **activist**, **sultry**, **nature**, and round again), Ctrl+= and Ctrl+- change the text size. With a colour theme the rows, menus and prompts become rounded cards; the two inks stay text on the page.
 
+### Ask the assistant (type or dictate an instruction)
+
+The assistant is Claude, by Anthropic. You tell it what to do in one sentence — "dentist Thursday at 2 pm", "what do I have next week?", "move the dentist to Friday", "delete Tuesday's yoga only" — and it does it in your calendars.
+
+1. The first time, turn it on: in the **settings**, touch the **assistant** line to switch it from "off" to "on" (on the computer, from "turned off" to "turned on"). Until then the assistant shows nowhere else.
+2. On the phone: the **⋯** menu, then **assistant**. On the computer: **assistant** in the left column, or Ctrl+I; the assistant's window stays open beside the calendar.
+3. Type the instruction, or touch **dictate**, speak, then **stop and write down**: your words arrive in the field, where you can correct them.
+4. **send**.
+
+An event that is created is created at once and listed in the conversation. A change or a deletion is shown first — the event, what changes — and waits for your answer: **yes**, **yes to all of it** (for the rest of this request) or **no**. For an event that repeats, the assistant asks whether you mean this one, the following ones or the whole series when your sentence does not say.
+
+What is needed before the first time:
+
+- On the computer, the simplest is Claude Code (the `claude` command, signed in with your Claude plan): if it is installed, the assistant goes through it, without a key. Otherwise, or if you prefer, an Anthropic API key (paid by use), entered in the settings under **assistant**.
+- On the phone, an Anthropic API key, entered in the settings (**assistant's API key**).
+- To dictate: on the phone, the first dictation offers to download the speech model (about 190 MB, once); on the computer, the Python module faster-whisper is needed.
+
 ## Settings
 
 ### On the phone
@@ -1520,6 +1537,10 @@ Uninstalling the program leaves this file in place; delete it yourself to remove
 **export credentials…** writes your accounts (server, login, password, feeds, Google access and connection) into a file. Reader's Calendar, Reader's Tasks and Reader's Notes can share the same file, each in its own part: exporting into an existing file adds to it. The look and the other settings are not in it.
 
 The file holds your passwords in clear. Carry it on a USB key or in your own cloud folder, not by e-mail, and delete it once imported.
+
+### The assistant
+
+The assistant is the only part of the app that sends anything to a third party, and only when you give it an instruction: the text of the instruction, and the events it reads to answer it (titles, dates, places, notes, calendar names), go to Anthropic — through Claude Code on your plan, or with your API key. It has no other tool: no web, no files. A dictation is written down on your own device; the sound goes nowhere and is not kept. On the phone, the API key is left out of Android's backups; on the computer, it is in the configuration file, readable by you alone.
 
 ## With the other apps
 
