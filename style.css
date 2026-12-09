@@ -43,6 +43,10 @@ body {
   background: var(--paper);
 }
 
+/* Atkinson Hyperlegible has no Cyrillic: the Russian page takes one system face for everything,
+   rather than Latin names in one face and the sentences around them in another. */
+html[lang="ru"] body { font-family: system-ui, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
+
 main { max-width: 78rem; margin: 0 auto; padding: 0 1.5rem; }
 
 a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: .15em; }
@@ -79,7 +83,8 @@ header.site {
 }
 header.site .title { margin: 0; }
 header.site .title a { color: var(--ink); text-decoration: none; font-weight: 700; font-size: 1.15rem; }
-header.site nav { display: flex; gap: .2rem; }
+header.site nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .2rem; }
+header.site nav a.lang { padding: .35rem .4rem; }
 header.site nav a {
   color: var(--ink-2);
   text-decoration: none;

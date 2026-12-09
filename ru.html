@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Приложения, написанные с Claude Code — gallaz.ch</title>
+<meta name="description" content="Бесплатные приложения с открытым исходным кодом для Android, компьютера и браузера, написанные с Claude Code: семейство Reader's для спокойного чёрно-белого телефона, чаши для медитации, небольшие утилиты и инструменты для Linux. Без рекламы, без учётных записей, без алгоритмов.">
+<link rel="alternate" hreflang="en" href="https://funkypitt.github.io/gallaz-ch-eink/">
+<link rel="alternate" hreflang="fr" href="https://funkypitt.github.io/gallaz-ch-eink/fr.html">
+<link rel="alternate" hreflang="de" href="https://funkypitt.github.io/gallaz-ch-eink/de.html">
+<link rel="alternate" hreflang="es" href="https://funkypitt.github.io/gallaz-ch-eink/es.html">
+<link rel="alternate" hreflang="pt" href="https://funkypitt.github.io/gallaz-ch-eink/pt.html">
+<link rel="alternate" hreflang="ru" href="https://funkypitt.github.io/gallaz-ch-eink/ru.html">
+<link rel="alternate" hreflang="x-default" href="https://funkypitt.github.io/gallaz-ch-eink/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;700&family=Atkinson+Hyperlegible+Mono&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header class="site">
+  <p class="title"><a href="ru.html">gallaz.ch/apps</a></p>
+  <nav>
+    <a href="#get">Установить</a>
+    <a href="#readers">Reader's</a>
+    <a href="#desktop">Компьютер</a>
+    <a href="#others">Другие проекты</a>
+    <a href="index.html" class="lang" hreflang="en" lang="en">EN</a>
+    <a href="fr.html" class="lang" hreflang="fr" lang="fr">FR</a>
+    <a href="de.html" class="lang" hreflang="de" lang="de">DE</a>
+    <a href="es.html" class="lang" hreflang="es" lang="es">ES</a>
+    <a href="pt.html" class="lang" hreflang="pt" lang="pt">PT</a>
+    <a href="ru.html" class="lang active" hreflang="ru" lang="ru">RU</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>Бесплатные приложения, написанные с Claude Code</h1>
+    <p class="lede">Приложения с открытым исходным кодом для Android, компьютера и браузера. Они написаны с помощью <a href="https://claude.com/claude-code">Claude Code</a> и раздаются даром: без рекламы, без учётных записей, без алгоритмов — ничто не борется за ваше внимание. В первую очередь это <a href="#readers">семейство Reader's</a>: спокойный чёрно-белый телефон, только текст, в <a href="#get">Google Play и F-Droid</a>. Затем чаши для медитации, несколько небольших утилит, инструменты для Linux и два расширения для браузера. Здесь собрано всё, что опубликовано, на английском, французском, немецком, испанском, португальском и русском, с исходным кодом на GitHub.</p>
+    <p class="cta"><a class="btn primary" href="#get">Установить приложения</a> <a class="btn" href="#readers">Посмотреть приложения</a></p>
+    <p class="manual">Руководство (на английском), все функции всех приложений: <a href="manual/readers-manual-en.pdf">PDF</a> · <a href="manual/readers-manual-en.txt">простой текст, чтобы передать ИИ-ассистенту</a> · <a href="manual/readers-mode-d-emploi-fr.pdf">на французском</a></p>
+  </div>
+  <p class="phones"><img src="img/com.freedomfighter.readerslauncher-1.png" alt="" width="260" height="462"><img src="img/com.freedomfighter.readersnotes-1.png" alt="" width="260" height="462"><img src="img/com.freedomfighter.readerscalendar-1.png" alt="" width="260" height="462"><img src="img/com.freedomfighter.readerstasks-1.png" alt="" width="260" height="462"></p>
+</section>
+
+<div class="layout">
+<nav class="rail" aria-label="На этой странице">
+  <ol>
+    <li><a href="#get">Как установить приложения</a></li>
+    <li><a href="#readers">Семейство Reader's</a></li>
+    <li><a href="#seniors">Для пожилых людей</a></li>
+    <li><a href="#also">Читать, писать, играть</a></li>
+    <li><a href="#meditation">Медитация и дыхание</a></li>
+    <li><a href="#android">Другие приложения для Android</a></li>
+    <li><a href="#desktop">На компьютере</a></li>
+    <li><a href="#tools">Инструменты для компьютера</a></li>
+    <li><a href="#extensions">Расширения для браузера</a></li>
+    <li><a href="#thinkbook">E Ink на ThinkBook</a></li>
+    <li><a href="#more">Ещё на GitHub</a></li>
+  </ol>
+</nav>
+<div class="content">
+
+<!-- ==================== Getting the apps ==================== -->
+<section class="platform get" id="get">
+  <h2>Как установить приложения</h2>
+  <p class="lede">Есть два способа, и в обоих приложения обновляются сами: <strong>Google Play</strong> — для приложений, которые там опубликованы, и <strong>репозиторий F-Droid</strong>, где есть все. Кнопки находятся в карточке каждого приложения ниже. Две копии одного приложения подписаны разными ключами: чтобы перейти с одного способа на другой, сначала удалите приложение.</p>
+
+  <div class="ways">
+  <section class="way" id="play">
+    <h3>Google Play <small>(обновления приходят сами)</small></h3>
+    <p>У приложений, которые есть в Google Play, в карточке есть кнопка <strong>Google Play</strong>: нажмите её на телефоне или откройте на компьютере и выберите телефон для установки. Больше ничего настраивать не нужно.</p>
+    <p>Там есть не все приложения: некоторые ещё проходят проверку, а нескольким в этом магазине не место. Их можно установить из F-Droid.</p>
+  </section>
+
+  <section class="way" id="fdroid">
+    <h3>F-Droid <small>(обновления приходят сами)</small></h3>
+    <ol>
+      <li>Установите клиент <a href="https://f-droid.org/">F-Droid</a> (подойдут также Droid-ify и Neo Store).</li>
+      <li>Добавьте репозиторий: нажмите кнопку ниже на телефоне или отсканируйте код с экрана компьютера.</li>
+      <li>Обновите список, найдите приложение, установите. Дальше F-Droid сам обновляет все приложения.</li>
+    </ol>
+    <p><a class="btn primary" href="fdroidrepos://funkypitt.github.io/fdroid-repo/repo?fingerprint=64191E58C98AD1971BCA0669B6BFAB5C7135D6411A8EAA252741C2D35F16107C">Добавить в F-Droid</a></p>
+    <p class="qr"><img src="img/fdroid-qr.svg" alt="QR-код: добавить репозиторий в F-Droid" width="148" height="148"><br><small>С компьютера: отсканируйте телефоном.</small></p>
+    <p>Адрес: <code>https://funkypitt.github.io/fdroid-repo/repo</code><br>Отпечаток: <code>64191E58C98AD1971BCA0669B6BFAB5C7135D6411A8EAA252741C2D35F16107C</code></p>
+  </section>
+
+  <section class="way" id="apk">
+    <h3>Файл APK <small>(крайний случай: без обновлений)</small></h3>
+    <p>У каждого приложения есть ещё ссылка <strong>APK</strong> — тот же файл, что в репозитории F-Droid. Установленное так приложение не обновляется: за каждой новой версией придётся возвращаться сюда. Подходит, чтобы попробовать приложение, или для устройства, где нет ни Google Play, ни F-Droid.</p>
+  </section>
+  </div>
+</section>
+
+<!-- ==================== Reader's ==================== -->
+<section class="platform" id="readers">
+  <h2>Семейство Reader's</h2>
+  <p class="lede">Телефон, который читается как страница. Приложения из одного текста, по умолчанию белым по чёрному; при желании — те же десять цветовых тем, что в клавиатуре Plume. Без значков, без карточек, без учётной записи. Лаунчер показывает слова; календарь, задачи, заметки, книги и ленты читаются как газета; Reader's Detox держит соцсети на расстоянии. В духе Light Phone, на любом Android. Все приложения переведены на английский, французский, немецкий, испанский, португальский и русский. У большинства есть и стандартные чёрно-белые виджеты для любого другого лаунчера. Чёрно-белое оформление подходит телефону или планшету с экраном E Ink не хуже, чем любому другому экрану: с таких устройств эти приложения и начались.</p>
+
+  <article class="app" id="readers-launcher">
+    <div class="text">
+    <h2>Reader's Launcher</h2>
+    <p class="meta"><span>v1.28.0</span><span>MIT</span><code>com.freedomfighter.readerslauncher</code></p>
+    <p>Главный экран из слов: приложения и категории по одному в строке, небольшая сетка для самых нужных приложений и плитки в две строки — время, погода, ближайшее событие, задачи, заметка, книга или слово дня. Страницы неподвижны, прокрутки нет; жест смахивания открывает книгу.</p>
+    <div class="links">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.freedomfighter.readerslauncher">Google Play</a>
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/ReadersLauncher-v1.28.0.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-launcher">Исходный код</a>
+    </div>
+    </div>
+    <p class="shots"><img src="img/com.freedomfighter.readerslauncher-1.png" alt="" loading="lazy"><img src="img/com.freedomfighter.readerslauncher-2.png" alt="" loading="lazy"></p>
+  </article>
+
+  <article class="app" id="readers-calendar">
+    <div class="text">
+    <h2>Reader's Calendar</h2>
+    <p class="meta"><span>Android v1.23.0</span><span>Компьютер v1.20.0</span><span>MIT</span><code>com.freedomfighter.readerscalendar</code></p>
+    <p>Чёрно-белый календарь для тех календарей, которые уже есть в телефоне. События — сплошные блоки на сетке времени, белое — свободное время; календарь события обозначен словом, а не цветом. На компьютере — Windows, macOS, Linux — тот же вид через CalDAV или Google с собственным клиентом OAuth.</p>
+    <div class="links">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.freedomfighter.readerscalendar">Google Play</a>
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/ReadersCalendar-v1.23.0.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-calendar-desktop/releases/latest">Windows, macOS, Linux</a>
+      <a class="btn" href="https://funkypitt.github.io/apt-repo/">apt</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-calendar">Исходный код</a>
+    </div>
+    </div>
+    <p class="shots"><img src="img/com.freedomfighter.readerscalendar-1.png" alt="" loading="lazy"><img src="img/com.freedomfighter.readerscalendar-2.png" alt="" loading="lazy"><img class="wide" src="img/com.freedomfighter.readerscalendar-desktop.png" alt="" loading="lazy"></p>
+  </article>
+
+  <article class="app" id="readers-tasks-android">
+    <div class="text">
+    <h2>Reader's Tasks</h2>
+    <p class="meta"><span>Android v1.9.1</span><span>Компьютер v1.8.1</span><span>MIT</span><code>com.freedomfighter.readerstasks</code></p>
+    <p>Списки задач CalDAV (Infomaniak, Tasks.org, Nextcloud, Radicale) в виде простых текстовых списков. Задачи можно перетаскивать, порядок сохраняется на сервере. Есть и версия для компьютера: Windows, macOS и Linux.</p>
+    <div class="links">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.freedomfighter.readerstasks">Google Play</a>
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/ReadersTasks-v1.9.1.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-tasks/releases/latest">Windows, macOS, Linux</a>
+      <a class="btn" href="https://funkypitt.github.io/apt-repo/">apt</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-tasks-android">Исходный код</a>
+    </div>
+    </div>
+    <p class="shots"><img src="img/com.freedomfighter.readerstasks-1.png" alt="" loading="lazy"><img src="img/com.freedomfighter.readerstasks-2.png" alt="" loading="lazy"><img class="wide" src="img/com.freedomfighter.readerstasks-desktop.png" alt="" loading="lazy"></p>
+  </article>
+
+  <article class="app" id="readers-notes">
+    <div class="text">
+    <h2>Reader's Notes</h2>
+    <p class="meta"><span>Android v1.17.0</span><span>Компьютер v1.9.1</span><span>MIT</span><code>com.freedomfighter.readersnotes</code></p>
+    <p>Заметки простым текстом, набранные или надиктованные. Речь превращается в текст на самом телефоне, никуда ничего не отправляется. Каждая заметка — файл .txt; при желании заметки синхронизируются в обе стороны с вашей папкой WebDAV (kDrive, Nextcloud…), и компьютер видит обычные файлы. На компьютере — Windows, macOS, Linux — те же заметки через ту же папку.</p>
+    <div class="links">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.freedomfighter.readersnotes">Google Play</a>
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/ReadersNotes-v1.17.0.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-notes-desktop/releases/latest">Windows, macOS, Linux</a>
+      <a class="btn" href="https://funkypitt.github.io/apt-repo/">apt</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-notes">Исходный код</a>
+    </div>
+    </div>
+    <p class="shots"><img src="img/com.freedomfighter.readersnotes-1.png" alt="" loading="lazy"><img src="img/com.freedomfighter.readersnotes-2.png" alt="" loading="lazy"><img class="wide" src="img/com.freedomfighter.readersnotes-desktop.png" alt="" loading="lazy"></p>
+  </article>
+
+  <article class="app" id="readers-books">
+    <div class="text">
+    <h2>Reader's Books</h2>
+    <p class="meta"><span>Android v1.26.0</span><span>Компьютер v1.22.0</span><span>MIT</span><code>com.freedomfighter.readersbooks</code></p>
+    <p>Читалка для экранов E Ink: полка в виде списка, страницы листаются касанием, прокрутки нет, на экране ничего лишнего. EPUB, MOBI, FB2 и текстовые файлы открываются из приложения, из файлового менеджера или через «Поделиться». Та же полка и те же страницы на компьютере.</p>
+    <div class="links">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.freedomfighter.readersbooks">Google Play</a>
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/ReadersBooks-v1.26.0.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-books-desktop/releases/latest">Windows, macOS, Linux</a>
+      <a class="btn" href="https://funkypitt.github.io/apt-repo/">apt</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-books">Исходный код</a>
+    </div>
+    </div>
+    <p class="shots"><img src="img/com.freedomfighter.readersbooks-1.png" alt="" loading="lazy"><img src="img/com.freedomfighter.readersbooks-2.png" alt="" loading="lazy"></p>
+  </article>
+
+  <article class="app" id="readers-bookshop">
+    <div class="text">
+    <h2>Reader's Bookshop</h2>
+    <p class="meta"><span>v1.5.0</span><span>MIT</span><code>com.freedomfighter.readersbookshop</code></p>
+    <p>Находит бесплатные электронные книги и скачивает их для Reader's Books или любой другой читалки. Один запрос ищет сразу в Project Gutenberg, Standard Ebooks, Wikisource, Bibliothèque numérique romande, Ebooks libres et gratuits, textos.info и Internet Archive. Если известны годы жизни автора, приложение сообщает, перешло ли произведение в общественное достояние. Anna's Archive выключен, пока вы сами его не включите.</p>
+    <div class="links">
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/ReadersBookshop-v1.5.0.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-bookshop">Исходный код</a>
+    </div>
+    </div>
+    <p class="shots"><img src="img/com.freedomfighter.readersbookshop-1.png" alt="" loading="lazy"></p>
+  </article>
+
+  <article class="app" id="readers-recorder">
+    <div class="text">
+    <h2>Reader's Recorder</h2>
+    <p class="meta"><span>v1.17.0</span><span>MIT</span><code>com.freedomfighter.readersrecorder</code></p>
+    <p>Одно касание — и записывается заметка, лекция или разговор. Телефон сам расшифровывает запись (whisper.cpp), выравнивает громкость в копии для прослушивания и может выписать главное (бета). С телефона ничего не уходит. При желании записи выгружаются в вашу папку WebDAV.</p>
+    <div class="links">
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/ReadersRecorder-v1.17.0.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-recorder">Исходный код</a>
+    </div>
+    </div>
+  </article>
+
+  <article class="app" id="readers-podcasts">
+    <div class="text">
+    <h2>Reader's Podcasts</h2>
+    <p class="meta"><span>Android v1.16.0</span><span>Компьютер v1.12.1</span><span>MIT</span><code>com.freedomfighter.readerspodcasts</code></p>
+    <p>Подкаст-плеер из одного текста: каналы, выпуски, избранное, загрузки — без обложек, без магазина, без рекомендаций. Импорт и экспорт OPML; версия для компьютера читает те же списки. Выпуск можно расшифровать и перевести прямо на телефоне и читать во время прослушивания: касание строки переносит звук в это место.</p>
+    <div class="links">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.freedomfighter.readerspodcasts">Google Play</a>
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/ReadersPodcasts-v1.16.0.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-podcasts-desktop/releases/latest">Linux (.deb, PKGBUILD)</a>
+      <a class="btn" href="https://funkypitt.github.io/apt-repo/">apt</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-podcasts">Исходный код</a>
+    </div>
+    </div>
+    <p class="shots"><img src="img/com.freedomfighter.readerspodcasts-1.png" alt="" loading="lazy"><img src="img/com.freedomfighter.readerspodcasts-2.png" alt="" loading="lazy"></p>
+  </article>
+
+  <article class="app" id="readers-audio">
+    <div class="text">
+    <h2>Reader's Audio Player</h2>
+    <p class="meta"><span>v1.11.0</span><span>MIT</span><code>com.freedomfighter.readersaudio</code></p>
+    <p>Чёрно-белый аудиоплеер с одним дополнением: расшифровкой на телефоне. Язык и качество выбираются каждый раз, текст сохраняется в файл .txt, который откроет любая читалка, а по запросу в начале файла записывается главное (бета). Расшифровку тоже можно перевести на телефоне. Делиться можно и звуком, и текстом.</p>
+    <div class="links">
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/ReadersAudio-v1.11.0.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-audio">Исходный код</a>
+    </div>
+    </div>
+    <p class="shots"><img src="img/com.freedomfighter.readersaudio-1.png" alt="" loading="lazy"><img src="img/com.freedomfighter.readersaudio-2.png" alt="" loading="lazy"></p>
+  </article>
+
+  <article class="app" id="readers-mindful">
+    <div class="text">
+    <h2>Reader's Mindful Tool</h2>
+    <p class="meta"><span>v1.3.0</span><span>MIT</span><code>com.freedomfighter.readersmindful</code></p>
+    <p>Чаша, которая звучит, когда она нужна: один удар каждые несколько минут, пока вы её не остановите; медитация заданной длины, которую завершают три удара; или один либо три удара каждый день в назначенное время. Пять чаш или собственная запись. Звучит вовремя, даже если телефон крепко спит.</p>
+    <div class="links">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.freedomfighter.readersmindful">Google Play</a>
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/ReadersMindful-v1.3.0.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-mindful">Исходный код</a>
+    </div>
+    </div>
+    <p class="shots"><img src="img/com.freedomfighter.readersmindful-1.png" alt="" loading="lazy"><img src="img/com.freedomfighter.readersmindful-2.png" alt="" loading="lazy"></p>
+  </article>
+
+  <article class="app" id="readers-foodlog">
+    <div class="text">
+    <h2>Reader's Food Log</h2>
+    <p class="meta"><span>v1.6.1</span><span>MIT</span><code>com.freedomfighter.readersfoodlog</code></p>
+    <p>Дневник питания из одних фотографий. Одно касание — виджет, плитка быстрых настроек или большая кнопка — и снимок сделан; по времени он получает подпись: завтрак, обед, ужин или перекус. Одна папка на день, физическая активность в одно касание, вес и его график. Без калорий, без набора текста, без разрешения на доступ к сети.</p>
+    <div class="links">
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/ReadersFoodLog-v1.6.1.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-foodlog">Исходный код</a>
+    </div>
+    </div>
+  </article>
+
+  <article class="app" id="readers-scanner">
+    <div class="text">
+    <h2>Reader's Scanner</h2>
+    <p class="meta"><span>Android v1.6.0</span><span>Компьютер v1.4.0</span><span>MIT</span><code>com.freedomfighter.readersscanner</code></p>
+    <p>Сканер документов: страница находится, выравнивается и очищается, о смазанном снимке приложение сообщает сразу, а текст распознаётся на телефоне на семи языках. Каждый документ становится PDF с поиском по тексту, с датой и вашим названием, и лежит в больших простых папках. Им можно поделиться как PDF, картинками или текстом и при желании скопировать в свою папку WebDAV. При первом запуске вы выбираете движок: Google ML Kit (самый надёжный; закрытый код, нужны сервисы Google Play, в Google уходит статистика использования, но не документы) или свободные (собственный поиск страницы и Tesseract). На компьютере — Windows, macOS, Linux — одна кнопка для настоящего сканера: он находится сам, податчик или стекло, обе стороны листа, те же папки, что на телефоне. Старым сканерам нужен <a href="https://www.naps2.com/download">NAPS2</a>.</p>
+    <div class="links">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.freedomfighter.readersscanner">Google Play</a>
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/ReadersScanner-v1.6.0.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-scanner-desktop/releases/latest">Windows, macOS, Linux</a>
+      <a class="btn" href="https://funkypitt.github.io/apt-repo/">apt</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-scanner">Исходный код</a>
+    </div>
+    </div>
+    <p class="shots"><img src="img/com.freedomfighter.readersscanner-1.png" alt="" loading="lazy"><img src="img/com.freedomfighter.readersscanner-2.png" alt="" loading="lazy"><img class="wide" src="img/com.freedomfighter.readersscanner-desktop.png" alt="" loading="lazy"></p>
+  </article>
+
+  <article class="app" id="readers-feeds">
+    <div class="text">
+    <h2>Reader's Feeds</h2>
+    <p class="meta"><span>v1.5.0</span><span>GPL-3.0</span><code>com.freedomfighter.readersfeeds</code></p>
+    <p>Программа для чтения RSS и Atom на экранах E Ink: статьи берутся с сайта, очищаются и читаются по страницам, без прокрутки. Импорт и экспорт OPML, платные подписки Substack.</p>
+    <div class="links">
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/ReadersFeeds-v1.5.0-arm64.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-feeds">Исходный код</a>
+    </div>
+    </div>
+    <p class="shots"><img src="img/com.freedomfighter.readersfeeds-1.png" alt="" loading="lazy"><img src="img/com.freedomfighter.readersfeeds-2.png" alt="" loading="lazy"></p>
+  </article>
+
+  <article class="app" id="socialblocker-detox">
+    <div class="text">
+    <h2>Reader's Detox</h2>
+    <p class="meta"><span>v1.10.0</span><span>GPL-3.0</span><code>com.parentcontrol.socialblocker.detox</code></p>
+    <p>Раньше называлось Social Detox. Блокирует YouTube, Instagram, TikTok, Reddit, X и Substack через локальный VPN, который отклоняет их DNS-запросы: без прокси, без сертификата, с телефона ничего не уходит. Сайты открыты в те часы, которые вы разрешили. Пока идёт блокировка, список сайтов и часы изменить нельзя, а чтобы её остановить, может понадобиться решить пять математических задач. Другой режим — дневной лимит: столько-то минут в день в приложениях выбранных сайтов, потом блокировка до полуночи. Препятствие, которое вы ставите себе сами, а не родительский контроль.</p>
+    <div class="links">
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/SocialDetox-v1.10.0-detox.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/SocialBlocker-Detox">Исходный код</a>
+    </div>
+    </div>
+    <p class="shots"><img src="img/com.parentcontrol.socialblocker.detox-1.png" alt="" loading="lazy"></p>
+  </article>
+
+  <article class="app" id="readers-files">
+    <div class="text">
+    <h2>Reader's Files</h2>
+    <p class="meta"><span>v1.0.0</span><span>GPL-3.0</span><code>com.freedomfighter.readersfiles</code></p>
+    <p>Файловый менеджер, который открывается страницей простых слов: «Загрузки», «Видео», «Изображения», «Аудио», «Документы», «Приложения», «Архивы», затем память телефона и её корень, с указанием свободного места. ZIP-архивы просматриваются без распаковки; 7z, rar, tar и их сжатые варианты распаковываются рядом с архивом. Встроенный просмотр картинок, видео, аудио, PDF и текста. Изменённая версия <a href="https://github.com/Raival-e/Prism-File-Explorer">Prism File Explorer</a> (GPL-3.0). Без разрешения на доступ к сети.</p>
+    <div class="links">
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/ReadersFiles-v1.0.0.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-files">Исходный код</a>
+    </div>
+    </div>
+  </article>
+
+  <article class="app" id="readers-phone">
+    <div class="text">
+    <h2>Reader's Phone</h2>
+    <p class="meta"><span>v1.12.0</span><span>MIT</span><code>com.freedomfighter.readersphone</code></p>
+    <p>Телефон крупным шрифтом: входящий вызов занимает весь экран, на нём две большие кнопки; пропущенные вызовы остаются наверху, пока на них не ответят; в контактах сначала избранные, потом недавние, потом все; клавиши набора номера крупные. Если во время разговора перейти в другое приложение, вызов остаётся на виду. Разговор можно записать и расшифровать на телефоне (whisper.cpp, общая модель) — предупредите собеседника.</p>
+    <div class="links">
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/ReadersPhone-v1.12.0.apk">APK</a>
+    </div>
+    </div>
+  </article>
+
+  <article class="app" id="readers-night">
+    <div class="text">
+    <h2>Reader's Night Filter</h2>
+    <p class="meta"><span>Android v1.5.0</span><span>Компьютер v1.0.1</span><span>MIT</span><code>com.freedomfighter.readersnight</code></p>
+    <p>Один переключатель делает экран серым, настолько тёплым, насколько позволяет телефон, и тусклым, а потом возвращает всё как было. Он есть в быстрых настройках, в виджете и в самом приложении. Нужно разрешение, которое выдаётся один раз с компьютера одной командой — она показана в приложении; root не нужен. Android не позволяет приложению убрать синий цвет полностью: оттенок ограничен самой тёплой настройкой телефона. Без шага с компьютером приложение всё равно накладывает на экран тёплую затемняющую пелену и объясняет, зачем нужны эта команда и оттенки серого. Фильтр может включаться сам в заданное время или на закате и выключаться утром.</p>
+    <p>На компьютере и в браузере, где приложение может убрать синий полностью: серый и янтарный с той яркостью, которую вы выберете, в GNOME, KDE Plasma, Windows, macOS (эти две версии предварительные), а также в Chrome и Brave. Подробности в разделе <a href="#desktop">На компьютере</a>.</p>
+    <div class="links">
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/ReadersNight-v1.5.0.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-night-desktop/releases/latest">Linux, браузер (Windows и macOS — предварительные версии)</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-night">Исходный код</a>
+    </div>
+    </div>
+  </article>
+  <article class="app" id="readers-attention">
+    <div class="text">
+    <h2>Reader's Attention</h2>
+    <p class="meta"><span>Android v1.4.0</span><span>MIT</span><code>com.freedomfighter.readersattention</code></p>
+    <p>Считает не экранное время, а бесцельное использование: приложения, которые открываются машинально (соцсети, игры, короткие видео). Каждый день итог записан словами: сколько раз открывали и на сколько, что открыли первым после разблокировки, самый долгий отрезок, вечер, быстрые проверки короче минуты. Касанием любое приложение переносится из «рефлекса» в «инструменты» и обратно. Ничего не работает, пока вы это не включите, и ничего не блокируется. Пауза перед «рефлекторным» приложением спрашивает «зачем?» и ждёт несколько секунд (вечером дольше, или пока вы не наберёте причину), а потом десять минут не трогает это приложение; через пятнадцать минут — напоминание в одну строку. Данные берутся из собственного журнала Android по разрешению «Доступ к данным об использовании»; разрешения на доступ к сети нет, с телефона ничего не уходит. Уведомления можно получать все вместе, три раза в день, в выбранное вами время; для этого есть плитка быстрых настроек. Перед «рефлекторным» приложением можно поставить дыхательную паузу (пять вдохов и выдохов, которые ведёт кольцо). Уровень паузы настраивается и для отдельного приложения.</p>
+    <div class="links">
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/ReadersAttention-v1.4.0.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-attention">Исходный код</a>
+    </div>
+    </div>
+  </article>
+  <article class="app" id="readers-motivation">
+    <div class="text">
+    <h2>Reader's Motivation</h2>
+    <p class="meta"><span>Android v1.2.0</span><span>MIT</span><code>com.freedomfighter.readersmotivation</code></p>
+    <p>Считайте дни и приступы тяги, которые вы пересилили. Для того, что хочется бросить (сахар, сигареты, алкоголь, экраны по вечерам), или того, что хочется делать каждый день. Одна страница на привычку: номер дня крупно, сколько раз вы устояли, чего удалось избежать в штуках и в деньгах, следующий рубеж («день 2 из недели», потом «ещё 5 дней до 66 дней»), ваша собственная причина, последние недели в виде ряда квадратиков. Срыв стоит одного дня и больше ничего: итоги никогда не уменьшаются, в этот день заголовок показывает то, что остаётся заработанным («19 дней продержались»), а приложение напоминает ваш план. «Тянет, прямо сейчас»: три минуты с дыхательным кольцом, вашей причиной и вашим планом, затем «прошло» или «был срыв». План, составленный заранее; дата начала, с которой всё начинается заново; одна строка, чтобы рассказать кому-нибудь, как идут дела. Виджет с ✓, который засчитывает ещё одну победу над тягой; ежедневное напоминание, которое вы включаете сами; резервная копия. Каждое решение опирается на опубликованные исследования о привычках и срывах (обзор лежит в репозитории). Только текст, белым по чёрному, шесть языков, без разрешения на доступ к сети.</p>
+    <div class="links">
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/ReadersMotivation-v1.2.0.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-motivation">Исходный код</a>
+    </div>
+    </div>
+  </article>
+
+</section>
+
+<!-- ==================== For older people ==================== -->
+<section class="platform" id="seniors">
+  <h2>Для пожилых людей</h2>
+  <p class="lede">Два приложения с очень крупным шрифтом, цветные, спокойные и без неожиданностей: большие кнопки, слова вместо значков, ничего не нужно смахивать.</p>
+
+  <article class="app" id="tchitchi">
+    <div class="text">
+    <h2>Tchitchi</h2>
+    <p class="meta"><span>v0.12.0</span><span>MIT</span><code>com.freedomfighter.tchitchi</code></p>
+    <p>Главный экран для пожилого человека: два столбца больших квадратных плиток. По плитке на приложение, с последними сообщениями или вызовами; по плитке на каждого близкого, с фотографией: одно касание — и идёт звонок. Случайно изменить экран нельзя: нужно держать палец восемь секунд, а потом трижды ответить «да». Tchitchi может быть и приложением для звонков (см. Tchitchi Phone). Двенадцать тем. Сообщения читаются из уведомлений и остаются на телефоне; ни рекламы, ни слежки.</p>
+    <div class="links">
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/Tchitchi-v0.12.0.apk">APK</a>
+    </div>
+    </div>
+  </article>
+
+  <article class="app" id="tchitchi-phone">
+    <div class="text">
+    <h2>Tchitchi Phone</h2>
+    <p class="meta"><span>v1.8.0</span><span>MIT</span><code>com.freedomfighter.tchitchi.phone</code></p>
+    <p>Телефонная часть Tchitchi отдельно — для телефона, на котором остаётся прежний главный экран. Входящий вызов занимает весь экран: фотография, имя крупным шрифтом и две большие кнопки. Пропущенные вызовы остаются наверху до нажатия «Перезвонить» или «Просмотрено». Касание человека открывает его карточку с большой зелёной кнопкой «Позвонить»: случайно никому не позвонить. Контакты (избранные, недавние, потом все), крупные клавиши набора номера, список вызовов. Двенадцать тем.</p>
+    <div class="links">
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/TchitchiPhone-v1.8.0.apk">APK</a>
+    </div>
+    </div>
+  </article>
+</section>
+
+<!-- ==================== Reading, writing, playing ==================== -->
+<section class="platform" id="also">
+  <h2>Читать, писать, играть</h2>
+  <p class="lede">Пять приложений вне семейства Reader's.</p>
+
+  <article class="app" id="epub-eink-newsreader">
+    <div class="text">
+    <h2>ePub Magazine Reader</h2>
+    <p class="meta"><span>v0.3.0</span><span>GPL-3.0</span><code>com.freedomfighter.magazinereader</code></p>
+    <p>Читает ежедневные газеты и журналы, которые рецепты новостей Calibre собирают в ePub (NZZ, The Economist, Courrier International…): оглавление разбито на страницы, каждая статья — отдельная страница.</p>
+    <div class="links">
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/MagazineReader-v0.3.0-magazine.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/epub-eink-newsreader">Исходный код</a>
+    </div>
+    </div>
+  </article>
+
+  <article class="app" id="littre-app">
+    <div class="text">
+    <h2>Le dictionnaire Littré</h2>
+    <p class="meta"><span>v1.2.0</span><span>GPL-3.0</span><code>ch.littre.littre_app</code></p>
+    <p>Полный словарь французского языка Литтре без интернета: 78 599 статей с этимологией, цитатами и произношением. Слово дня в виджете. Без подключения, без учётной записи.</p>
+    <div class="links">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=ch.littre.littre_app">Google Play</a>
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/Littre-v1.2.0-arm64.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/littre-app">Исходный код</a>
+    </div>
+    </div>
+    <p class="shots"><img src="img/ch.littre.littre_app-1.png" alt="" loading="lazy"><img src="img/ch.littre.littre_app-2.png" alt="" loading="lazy"></p>
+  </article>
+
+  <article class="app" id="clavier-plume">
+    <div class="text">
+    <h2>Clavier Plume</h2>
+    <p class="meta"><span>v2.1.3</span><span>FUTO Source First 1.1</span><code>ch.plume.clavier</code></p>
+    <p>Французская и английская клавиатура без разрешения на доступ в интернет, на основе FUTO Keyboard. Её французский словарь понимает элизии (l'ordinateur, qu'elle), инверсии (a-t-il) и типографику, узнаёт редкие слова, но не навязывает их. Исправления берутся только из словаря — языковой модели нет. Голосовой ввод без интернета.</p>
+    <p>Для репозитория F-Droid приложение слишком велико: APK лежит на странице релизов в GitHub, там же появляется каждая новая версия.</p>
+    <div class="links">
+      <a class="btn primary" href="https://github.com/funkypitt/clavier-plume/releases/latest">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/clavier-plume">Исходный код</a>
+    </div>
+    </div>
+  </article>
+
+  <article class="app" id="local-2p-games">
+    <div class="text">
+    <h2>Funky's 2P Games</h2>
+    <p class="meta"><span>v1.56</span><span>MIT</span><code>com.local2p.games</code></p>
+    <p>16 сенсорных игр для двоих на одном телефоне, экран поделён пополам: 4 in a Row, Caro, Awalé, Memory, Duck Chess, Tank Wars, Word Clash, Reversi, Tennis, Pool, Carrom, Air Hockey, Mini Golf, Star Clash, Hangman, Horse Jump. Правила — под знаком «?» в каждой игре. Интернет не нужен, разрешения не запрашиваются. Без рекламы, без учётных записей, без покупок.</p>
+    <div class="links">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.local2p.games">Google Play</a>
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/2P-Games-v1.56.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/local-2p-games">Исходный код</a>
+    </div>
+    </div>
+    <p class="shots"><img src="img/com.local2p.games-1.png" alt="" loading="lazy"><img src="img/com.local2p.games-2.png" alt="" loading="lazy"></p>
+  </article>
+  <article class="app" id="devine-moi">
+    <div class="text">
+    <h2>Devine-moi</h2>
+    <p class="meta"><span>v1.1.0</span><span>MIT</span><code>com.freedomfighter.devinemoi</code></p>
+    <p>Две игры с французскими словами: новые задания каждый день в полночь, одинаковые для всех. Слово дня: слово из пяти букв нужно угадать за шесть попыток; тренироваться можно без ограничений на словах из 5, 6 или 7 букв. Перепутанное слово: буквы нужно расставить по порядку, от четырёх букв до восьми, каждый раз на одну больше, а в конце — бонусное слово из девяти букв. Раскладка AZERTY, QWERTZ или QWERTY. Интерфейс на французском. Без рекламы, без учётной записи, без подключения, без разрешений.</p>
+    <div class="links">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.freedomfighter.devinemoi">Google Play</a>
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/Devine-moi-v1.1.0.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/devine-moi">Исходный код</a>
+    </div>
+    </div>
+    <p class="shots"><img src="img/com.freedomfighter.devinemoi-1.png" alt="" loading="lazy"><img src="img/com.freedomfighter.devinemoi-2.png" alt="" loading="lazy"></p>
+  </article>
+
+</section>
+
+<!-- ==================== Other projects: meditation ==================== -->
+<a id="others"></a>
+<section class="platform" id="meditation">
+  <h2>Медитация и дыхание</h2>
+  <p class="lede">Четыре приложения для Android, каждое делает что-то одно. Три приложения Retreat ведут расписание ретрита, и их ничто не прерывает: ни глубокий сон телефона, ни режим полёта, ни другой звук.</p>
+
+  <article class="app" id="retreat-timer">
+    <div class="text">
+    <h2>Retreat Timer</h2>
+    <p class="meta"><span>v1.14.1</span><span>MIT</span><code>com.freedomfighter.retreattimer</code></p>
+    <p>Поющие чаши в то время, которое вы назначите, — сигнал к началу или концу медитации. Ретрит идёт по расписанию, и никому не нужно следить за часами. Чаши звучат в любом случае, даже если телефон крепко спит. Пять чаш или собственная запись.</p>
+    <div class="links">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.freedomfighter.retreattimer">Google Play</a>
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/RetreatTimer-v1.14.1.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/retreat-timer">Исходный код</a>
+    </div>
+    </div>
+    <p class="shots"><img src="img/com.freedomfighter.retreattimer-1.png" alt="" loading="lazy"><img src="img/com.freedomfighter.retreattimer-2.png" alt="" loading="lazy"></p>
+  </article>
+
+  <article class="app" id="retreat-player">
+    <div class="text">
+    <h2>Retreat Player</h2>
+    <p class="meta"><span>v1.6.0</span><span>MIT</span><code>com.freedomfighter.retreatplayer</code></p>
+    <p>Воспроизводит беседы о Дхамме, колокола и песнопения во время ретрита. После запуска его ничто не прерывает — ни глубокий сон телефона, ни режим полёта.</p>
+    <div class="links">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.freedomfighter.retreatplayer">Google Play</a>
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/RetreatPlayer-v1.6.0.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/retreat-player">Исходный код</a>
+    </div>
+    </div>
+  </article>
+
+  <article class="app" id="retreat-walk">
+    <div class="text">
+    <h2>Retreat Walk</h2>
+    <p class="meta"><span>v1.1.0</span><span>MIT</span><code>com.freedomfighter.retreatwalk</code></p>
+    <p>Удар чаши каждые десять минут — или с любым другим интервалом, — пока вы её не остановите. Чтобы меняться ролями в парном упражнении или чтобы не засыпать. Одно число, одна кнопка.</p>
+    <div class="links">
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/RetreatWalk-v1.1.0.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/retreat-walk">Исходный код</a>
+    </div>
+    </div>
+    <p class="shots"><img src="img/com.freedomfighter.retreatwalk-1.png" alt="" loading="lazy"><img src="img/com.freedomfighter.retreatwalk-2.png" alt="" loading="lazy"></p>
+  </article>
+
+  <article class="app" id="box-breathing">
+    <div class="text">
+    <h2>4 Minutes Breathing</h2>
+    <p class="meta"><span>v2.2.1</span><span>GPL-3.0</span><code>com.freedomfighter.boxbreathing</code></p>
+    <p>Выберите фигуру и четыре минуты следите за точкой, которая её обходит: квадрат (дыхание по квадрату, 4-4-4-4), треугольник (4-4-4), 4-7-8, лепесток (3-3-6) или круг (когерентное дыхание, 5-5). Без настроек, без серий, без учётной записи, без слежки; занятие заканчивается на полном вдохе и выдохе. Подсказки сразу на английском и французском. Раньше называлось Box Breathing 4min.</p>
+    <div class="links">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.freedomfighter.boxbreathing">Google Play</a>
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/box-breathing-v2.2.1.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/box-breathing">Исходный код</a>
+    </div>
+    </div>
+  </article>
+</section>
+
+<!-- ==================== More Android apps ==================== -->
+<section class="platform" id="android">
+  <h2>Другие приложения для Android</h2>
+  <p class="lede">Небольшие утилиты и одна игра.</p>
+
+  <article class="app" id="rappels-geants">
+    <div class="text">
+    <h2>Rappels géants («Гигантские напоминания»)</h2>
+    <p class="meta"><span>v0.1.0</span><span>MIT</span><code>com.freedomfighter.rappelsgeants</code></p>
+    <p>Напоминания, которые невозможно пропустить, — для людей с СДВГ. В назначенное время напоминание занимает весь экран большими цветными буквами и звонит как будильник, заблокирован телефон или нет, и возвращается каждые 5 минут, пока вы не нажмёте «Готово» (или «позже»: 5 мин, 15 мин, 1 ч). Простые повторы. Семейные напоминания: у семьи общий календарь Google, и всё, что в нём есть, звонит на каждом телефоне с этим приложением; каждый отвечает за себя. Любому событию любого календаря на телефоне (Google, CalDAV…) можно назначить своё личное напоминание. При настройке приложение показывает каждый параметр Android заранее и само возвращается, как только он включён. Французский и английский. Без учётной записи, без сервера.</p>
+    <div class="links">
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/RappelsGeants-v0.1.0.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/rappels-geants">Исходный код</a>
+    </div>
+    </div>
+    <p class="shots"><img src="img/com.freedomfighter.rappelsgeants-1.png" alt="" loading="lazy"><img src="img/com.freedomfighter.rappelsgeants-2.png" alt="" loading="lazy"></p>
+  </article>
+
+  <article class="app" id="swiss-bike-hike-map">
+    <div class="text">
+    <h2>Swiss Bikers and Pedestrians Map</h2>
+    <p class="meta"><span>v0.21.0</span><span>MIT</span><code>com.freedomfighter.swissbikehike</code></p>
+    <p>Карта для велосипеда, пеших походов и общественного транспорта в Швейцарии, в духе старых GPS-навигаторов: один экран, большие кнопки, официальные пешие тропы, веломаршруты и линии общественного транспорта в цветах дорожных указателей на карте swisstopo. Маршрут строится на телефоне через сколько угодно точек; ведёт одна большая стрелка, и ведение продолжается при выключенном экране. Профиль высот, треки GPX, избранное, ночная карта, вся страна без интернета одной кнопкой. Общественный транспорт: ближайшие поездки до вашей остановки, нарисованные участок за участком, затем подсказки большими буквами (идти, сесть, выйти, пересесть); с интернетом — данные в реальном времени, по желанию — офлайн-расписание всей Швейцарии. Что есть вокруг, без интернета: питьевая вода, укрытия, горные хижины, места для костра, веломагазины, пекарни, фермерские лавки, рестораны, кемпинги… из OpenStreetMap. Шесть языков. Без учётной записи, без слежки.</p>
+    <div class="links">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.freedomfighter.swissbikehike">Google Play</a>
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/SwissBikersPedestriansMap-v0.21.0.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/swiss-bike-hike-map">Исходный код</a>
+    </div>
+    </div>
+    <p class="shots"><img src="img/com.freedomfighter.swissbikehike-1.png" alt="" loading="lazy"><img src="img/com.freedomfighter.swissbikehike-2.png" alt="" loading="lazy"></p>
+  </article>
+
+  <article class="app" id="mp4-remixer">
+    <div class="text">
+    <h2>MP4 Remixer</h2>
+    <p class="meta"><span>v1.0.0</span><span>GPL-3.0</span><code>com.freedomfighter.mp4remixer</code></p>
+    <p>Делает видео квадратным, или уменьшает его до 1080p либо 720p, или и то и другое. Выберите видео в галерее или отправьте их в приложение через «Поделиться»; для квадрата передвиньте рамку на каждом видео, чтобы выбрать, что останется в кадре. Новые файлы сохраняются в Movies/MP4 Remixer, оригиналы не меняются; обработка нескольких файлов продолжается, когда вы выходите из приложения. Без разрешения на доступ к сети. Android 10 или новее.</p>
+    <div class="links">
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/MP4-Remixer-v1.0.0.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/mp4-remixer">Исходный код</a>
+    </div>
+    </div>
+  </article>
+
+  <article class="app" id="mp4-to-mp3">
+    <div class="text">
+    <h2>MP4 to MP3</h2>
+    <p class="meta"><span>v1.0.2</span><span>GPL-3.0</span><code>app.mp4tomp3</code></p>
+    <p>Выберите видео или отправьте их в приложение через «Поделиться»: каждое превращается в MP3 320 кбит/с в папке «Загрузки», и им сразу можно поделиться. Один экран, сразу много файлов, работа продолжается в фоне. Все форматы, которые умеет воспроизводить телефон. Без разрешения на доступ к сети.</p>
+    <div class="links">
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/MP4-to-MP3-v1.0.2.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/mp4-to-mp3">Исходный код</a>
+    </div>
+    </div>
+    <p class="shots"><img src="img/app.mp4tomp3-1.png" alt="" loading="lazy"></p>
+  </article>
+
+  <article class="app" id="9barista-timer">
+    <div class="text">
+    <h2>Timer for 9Barista</h2>
+    <p class="meta"><span>v1.3.2</span><span>MIT</span><code>com.freedomfighter.baristatimer</code></p>
+    <p>Таймер эспрессо для кофеварки 9Barista, которая ставится на плиту. Три касания на каждую чашку: когда кофеварка встала на огонь, когда показался кофе, когда всё готово. Время нагрева, затем экстракция с отмеченной зоной 25–30 с, затем совет по помолу. Ничего не сохраняется; единственное разрешение — вибрация.</p>
+    <div class="links">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.freedomfighter.baristatimer">Google Play</a>
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/TimerFor9Barista-v1.3.2.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/9barista-timer">Исходный код</a>
+    </div>
+    </div>
+    <p class="shots"><img src="img/com.freedomfighter.baristatimer-1.png" alt="" loading="lazy"></p>
+  </article>
+
+  <article class="app" id="tankwars-mobile">
+    <div class="text">
+    <h2>Tank Wars Mobile</h2>
+    <p class="meta"><span>v1.1.1</span><span>MIT</span><code>com.freedomfighter.tankwars</code></p>
+    <p>Артиллерийская игра для DOS Tank Wars 3.2 (1992) Кеннета Морса, сделанная заново для сенсорного экрана: угол, сила выстрела, ветер, траектория заранее не показывается; 16 видов оружия, 3 вида защиты, разрушаемый ландшафт. Вдвоём на одном телефоне или по сети по коду комнаты. Без рекламы, без покупок. Это ещё и одна из 16 игр в <a href="#local-2p-games">Funky's 2P Games</a>.</p>
+    <div class="links">
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/TankWars-v1.1.1.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/tankwars-mobile">Исходный код</a>
+    </div>
+    </div>
+    <p class="shots"><img class="wide" src="img/com.freedomfighter.tankwars-1.png" alt="" loading="lazy"><img class="wide" src="img/com.freedomfighter.tankwars-2.png" alt="" loading="lazy"></p>
+  </article>
+</section>
+
+<!-- ==================== Desktop ==================== -->
+<section class="platform" id="desktop">
+  <h2>На компьютере</h2>
+  <p class="lede">Reader's Calendar, Tasks, Notes и Scanner есть также для Windows, macOS и Linux, Reader's Podcasts — для Linux, а Reader's Night Filter — для компьютера и браузера. Кнопка загрузки находится в карточке каждого приложения выше.</p>
+
+  <article class="app" id="readers-video-editor">
+    <div class="text">
+    <h2>Reader's Video Editor</h2>
+    <p class="meta"><span>Компьютер v1.16.0</span><span>MIT</span></p>
+    <p>Монтаж видео или аудиозаписи выделением текста. Слова расшифровываются на компьютере (или читаются из файла субтитров) и показываются на странице; то, что вы выделите, остаётся — или вырезается. Склейки попадают в тишину между двумя словами, каждый фрагмент получает плавное начало и конец, а к новому файлу прилагаются журнал склеек и монтажный лист. Эту же страницу удобно просто читать: расшифровка с просторными абзацами, которая следует за звуком; её можно сохранить или скопировать. Видео можно взять и по адресу на YouTube или X: оно скачивается вместе с субтитрами и открывается. Перевод и субтитры через traduction toolkit, редактор субтитров, квадратный кадр (1:1) для соцсетей и улучшение звука при экспорте (убираются гул и фоновый шум, громкость приводится к норме). Оформление — как у исходной «страницы с маркером»: бумажный лист, жёлтый маркер, одна оранжевая кнопка. Шесть языков, вручную ничего устанавливать не нужно; кроме этой загрузки, с компьютера ничего не уходит.</p>
+    <div class="links">
+      <a class="btn primary" href="https://github.com/funkypitt/readers-video-editor/releases/latest">Скачать (Windows, macOS, Linux)</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-video-editor">Исходный код</a>
+    </div>
+    </div>
+  </article>
+
+  <article class="app" id="readers-night-desktop">
+    <div class="text">
+    <h2>Reader's Night Filter для компьютера и браузера</h2>
+    <p class="meta"><span>v1.0.1</span><span>MIT</span></p>
+    <p>Делает экран серо-янтарным, совсем без синего света, с той яркостью, которую вы выберете, а потом возвращает всё как было. Один переключатель: в быстрых настройках GNOME, в меню приложений KDE Plasma 6, в области уведомлений Windows, в строке меню macOS, на панели инструментов Chrome и Brave. Есть сочетание клавиш и, при желании, расписание. Устанавливается для одного пользователя, без прав администратора, без доступа к сети. Версии для Windows 10/11 и macOS 13+ предварительные: на настоящем экране их ещё не проверяли.</p>
+    <div class="links">
+      <a class="btn primary" href="https://github.com/funkypitt/readers-night-desktop/releases/latest">Скачать (Linux, браузер)</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-night-desktop/releases">Windows, macOS (предварительная версия)</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-night-desktop">Исходный код</a>
+    </div>
+    </div>
+  </article>
+
+  <section class="install">
+    <h3>Debian / Ubuntu / Pop!_OS / Mint: репозиторий apt</h3>
+    <p>Шесть приложений для компьютера есть и в небольшом репозитории apt, так что они обновляются вместе с остальной системой.</p>
+    <pre>sudo mkdir -p /etc/apt/keyrings
+curl -fsSL https://funkypitt.github.io/apt-repo/funkypitt.gpg | sudo tee /etc/apt/keyrings/funkypitt.gpg &gt;/dev/null
+echo "deb [signed-by=/etc/apt/keyrings/funkypitt.gpg] https://funkypitt.github.io/apt-repo stable main" | sudo tee /etc/apt/sources.list.d/funkypitt.list
+sudo apt update &amp;&amp; sudo apt install readers-calendar readers-notes readers-tasks readers-scanner readers-podcasts readers-books</pre>
+    <p>Arch Linux: в репозитории каждого приложения есть PKGBUILD. Подробности на <a href="https://funkypitt.github.io/apt-repo/">funkypitt.github.io/apt-repo</a>.</p>
+  </section>
+
+  <section class="install">
+    <h3>Windows и macOS: первый запуск</h3>
+    <p>Reader's Books, Reader's Calendar, Reader's Notes и Reader's Tasks есть также в виде .exe для Windows и .dmg для macOS, на странице загрузки каждого приложения: один файл, ничего устанавливать не нужно, о Python думать не придётся. Это небольшие бесплатные приложения без платного сертификата, поэтому система один раз отнесётся к ним с недоверием — только один раз.</p>
+    <p><strong>Windows</strong>: при первом запуске появляется синее окно «Система Windows защитила ваш компьютер». <em>Подробнее</em> › <em>Выполнить в любом случае</em>.</p>
+    <p><strong>macOS</strong>: откройте .dmg — «apple-silicon» для Mac с M1 или новее, «intel» для более старого — и перетащите приложение в <em>Программы</em>, затем <strong>щёлкните приложение правой кнопкой › Открыть</strong> › <em>Открыть</em>. Двойной щелчок в этот момент только сообщит, что приложение нельзя открыть. Потом оно открывается как любое другое.</p>
+  </section>
+</section>
+
+<!-- ==================== Tools for the computer ==================== -->
+<section class="platform" id="tools">
+  <h2>Инструменты для компьютера</h2>
+  <p class="lede">Три проекта для Linux — для тех, кто время от времени открывает терминал.</p>
+
+  <article class="app" id="traduction-toolkit">
+    <div class="text">
+    <h2>Traduction toolkit: перевод, субтитры и дубляж видео с помощью ИИ</h2>
+    <p class="meta"><span>Python</span><span>Linux, видеокарта NVIDIA</span></p>
+    <p>Независимые скрипты на Python, которые переводят видео на любом языке, делают к нему субтитры, дублируют, пересказывают и нарезают из него клипы: WhisperX для распознавания слов, локальная языковая модель (Ollama, по умолчанию, без ключа API) или Claude для перевода, Qwen3-TTS для голосов; при желании клонируется голос оригинала. Графический интерфейс, пакет .deb и расширение для браузера управляют всем этим без командной строки. Нужна видеокарта NVIDIA примерно с 12 ГБ памяти (24 ГБ, чтобы всё работало локально); для Ryzen AI Max (Strix Halo) есть <a href="https://github.com/funkypitt/traduction-toolkit-AMD">форк под AMD/ROCm</a>. Документация на французском.</p>
+    <div class="links">
+      <a class="btn primary" href="https://github.com/funkypitt/traduction-toolkit">Исходный код и установщик</a>
+      <a class="btn" href="https://github.com/funkypitt/traduction-toolkit-AMD">Форк для AMD</a>
+    </div>
+    </div>
+  </article>
+
+  <article class="app" id="quai">
+    <div class="text">
+    <h2>Quai</h2>
+    <p class="meta"><span>GPL-3.0</span><span>Rust</span><span>COSMIC</span></p>
+    <p>Боковая док-панель в два столбца для рабочего стола COSMIC, в стиле панели запуска Unity из Ubuntu: слева закреплённые приложения, справа открытые, каждая плитка подсвечена цветом своего значка. Щелчок, щелчок средней кнопкой, щелчок правой кнопкой и перетаскивание делают то, чего от них ждёшь; ширина 130 пикселей — как две панели Unity.</p>
+    <div class="links">
+      <a class="btn primary" href="https://github.com/funkypitt/quai">Исходный код</a>
+    </div>
+    </div>
+    <p class="shots"><img class="wide" src="img/quai.png" alt="" loading="lazy"></p>
+  </article>
+
+  <article class="app" id="epub2md">
+    <div class="text">
+    <h2>epub2md</h2>
+    <p class="meta"><span>MIT</span><span>Python</span><code>pip install epub2md-ai</code></p>
+    <p>Преобразует книги EPUB в чистый Markdown для ИИ-инструментов (NotebookLM, Claude, ChatGPT): метаданные в заголовке, картинки извлечены и привязаны заново, без принудительных переносов строк, целые папки за один раз, чистый Python.</p>
+    <div class="links">
+      <a class="btn primary" href="https://pypi.org/project/epub2md-ai/">PyPI</a>
+      <a class="btn" href="https://github.com/funkypitt/epub2md">Исходный код</a>
+    </div>
+    </div>
+  </article>
+</section>
+
+<!-- ==================== Browser extensions ==================== -->
+<section class="platform" id="extensions">
+  <h2>Расширения для браузера</h2>
+  <p class="lede">Два расширения для Chrome и Firefox, которые загружаются из папки. Версия <a href="#readers-night-desktop">Reader's Night Filter</a> для браузера входит в его пакет для компьютера.</p>
+
+  <article class="app">
+    <div class="text">
+    <h2>PageTurn</h2>
+    <p class="meta"><span>v1.0.0</span><span>Manifest v3 + букмарклет</span></p>
+    <p>Показывает веб-страницы как книгу: страницы вместо прокрутки, листаются без анимации — как раз то, что нужно экрану E Ink. Распознаёт статьи на Substack, Medium, WordPress, Ghost, Dev.to и других сайтах, убирает рекламу, боковые колонки, всплывающие окна и комментарии.</p>
+    <div class="links">
+      <a class="btn primary" href="https://github.com/funkypitt/pageturn/archive/refs/heads/master.zip">Скачать (ZIP)</a>
+      <a class="btn" href="https://github.com/funkypitt/pageturn">Исходный код</a>
+    </div>
+    </div>
+  </article>
+
+  <article class="app">
+    <div class="text">
+    <h2>Social Media Blocker</h2>
+    <p class="meta"><span>v1.0</span><span>Chrome / Firefox (Manifest v3)</span></p>
+    <p>Блокирует соцсети и видеосайты. Чтобы пройти, решите пять математических задач возрастающей сложности: этого хватает, чтобы сбить рефлекс, но не настолько много, чтобы совсем не попасть на сайт. Ничего не собирает.</p>
+    <div class="links">
+      <a class="btn primary" href="https://github.com/funkypitt/social-blocker/archive/refs/heads/master.zip">Скачать (ZIP, Chrome и Firefox)</a>
+      <a class="btn" href="https://github.com/funkypitt/social-blocker">Исходный код</a>
+    </div>
+    </div>
+  </article>
+
+  <section class="install">
+    <h3>Установка</h3>
+    <ol>
+      <li>Скачайте и распакуйте ZIP.</li>
+      <li>Chrome: <code>chrome://extensions/</code> → «Режим разработчика» → «Загрузить распакованное расширение» → выберите папку.</li>
+      <li>Firefox: <code>about:debugging#/runtime/this-firefox</code> → «Загрузить временное дополнение» → выберите <code>manifest.firefox.json</code> (Social Media Blocker) или <code>manifest.json</code>.</li>
+    </ol>
+  </section>
+</section>
+
+<!-- ==================== E-ink on the ThinkBook ==================== -->
+<section class="platform" id="thinkbook">
+  <h2>E Ink на ThinkBook Plus (Linux)</h2>
+  <p class="lede">С чего всё началось: два инструмента для экрана E Ink на Lenovo ThinkBook Plus Gen 4.</p>
+
+  <article class="app">
+    <div class="text">
+    <h2>Tinta4PlusU</h2>
+    <p class="meta"><span>ThinkBook Plus Gen 4 IRU</span><span>Python</span></p>
+    <p>Управляет цветным экраном E Ink на Lenovo ThinkBook Plus Gen 4 IRU в Linux: переключение между OLED и E Ink, подсветка и яркость. GNOME, KDE Plasma, Cinnamon, XFCE, X11 и Wayland.</p>
+    <div class="links">
+      <a class="btn primary" href="https://github.com/funkypitt/Tinta4Plus-Universal/archive/refs/heads/main.zip">Скачать (ZIP)</a>
+      <a class="btn" href="https://github.com/funkypitt/Tinta4Plus-Universal">Исходный код</a>
+    </div>
+    </div>
+  </article>
+
+  <article class="app">
+    <div class="text">
+    <h2>eInk Reader</h2>
+    <p class="meta"><span>GPL-3.0</span><span>Python / PyQt5</span></p>
+    <p>Читалка электронных книг для экрана E Ink на ThinkBook: только страницы, а после каждого перелистывания через Tinta4PlusU подаётся команда, которая убирает остаточное изображение. EPUB, MOBI, PDF, DJVU, FB2, CBR/CBZ, Markdown, простой текст.</p>
+    <div class="links">
+      <a class="btn primary" href="https://github.com/funkypitt/eink-reader/archive/refs/heads/main.zip">Скачать (ZIP)</a>
+      <a class="btn" href="https://github.com/funkypitt/eink-reader">Исходный код</a>
+    </div>
+    </div>
+  </article>
+
+  <section class="install">
+    <h3>Установка</h3>
+    <p>Ubuntu 24.04+ (или производные). Отключите Secure Boot, чтобы получить доступ к встроенному контроллеру.</p>
+    <pre>git clone https://github.com/funkypitt/Tinta4Plus-Universal.git
+cd Tinta4Plus-Universal
+sudo bash installer.sh</pre>
+    <p>eInk Reader устанавливается похожим образом — см. его <a href="https://github.com/funkypitt/eink-reader">README</a>.</p>
+  </section>
+</section>
+
+<!-- ==================== More on GitHub ==================== -->
+<section class="platform" id="more">
+  <h2>Ещё на GitHub</h2>
+  <p class="lede">Открытые проекты поменьше или более узкие, только исходный код.</p>
+  <ul class="more">
+    <li><strong><a href="https://github.com/funkypitt/readers-speech">readers-speech</a></strong> Распознавание речи на телефоне для приложений Reader's: whisper.cpp и llama.cpp собираются один раз, модели скачиваются один раз и используются всеми приложениями. Библиотека для Android, подключённая как подмодуль в Recorder, Audio Player, Podcasts и Notes.</li>
+    <li><strong><a href="https://github.com/funkypitt/stardust">We Are Stardust</a></strong> Демо для Commodore 64 в виде самостоятельного приложения для Android: встроенный эмулятор C64 (Frodo) сам загружает диск.</li>
+    <li><strong><a href="https://github.com/funkypitt/les-meditations-app">les méditations</a></strong> Управляемые медитации с сайта enpleineconscience.ch в виде приложения на Flutter для Android и iOS, форк Anytime Podcast Player.</li>
+    <li><strong><a href="https://github.com/funkypitt/bsr-app">Bibliothèque Sonore</a></strong> Приложение для библиотеки аудиокниг e-bibliomedia в Лозанне: найти, взять, слушать (React Native).</li>
+    <li><strong><a href="https://github.com/funkypitt/satipanya-dharma-library">Satipanya Dharma Library</a></strong> Ленты подкастов, расшифровки и сайт с поиском для 442 бесед о Дхарме из центра Satipanya Buddhist Retreat.</li>
+    <li><strong><a href="https://github.com/funkypitt/threadforge">ThreadForge</a></strong> Локальный редактор тредов для X с помощью ИИ (Electron).</li>
+  </ul>
+</section>
+
+</div>
+</div>
+
+<footer class="site">
+  <p>Все проекты выпущены под свободными лицензиями · написаны с <a href="https://claude.com/claude-code">Claude Code</a> · <a href="https://github.com/funkypitt">github.com/funkypitt</a></p>
+</footer>
+</main>
+</body>
+</html>

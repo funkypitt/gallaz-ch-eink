@@ -1,8 +1,11 @@
 # gallaz.ch/apps
 
-The page of the apps written with Claude Code, for Android, the desktop and the browser. Two
-languages, no build step: `index.html` (English, the default), `fr.html` (French), `en.html`
-(a redirect kept for old links), `style.css`, `img/`, `manual/`.
+The page of the apps written with Claude Code, for Android, the desktop and the browser. Six
+languages, the same as the Reader's apps, and no build step: `index.html` (English, the
+default), `fr.html`, `de.html`, `es.html`, `pt.html`, `ru.html`, then `en.html` (a redirect kept
+for old links), `style.css`, `img/`, `manual/`. The six pages have the same lines in the same
+order, so a change to a card is made at the same line of each; the manual exists in English and
+French only, and the other four pages link to the English one.
 
 The public address is `gallaz.ch/apps`, a 301 to this repository's GitHub Pages site
 (https://funkypitt.github.io/gallaz-ch-eink/). `gallaz.ch/eink`, the address until October 2026,
@@ -20,7 +23,7 @@ markup from the previous single-column version, kept for the record.
 
 ## What's listed, in this order
 
-Everything public and of use beyond the author's circle, in both languages, each project linked
+Everything public and of use beyond the author's circle, in the six languages, each project linked
 to its GitHub repository and to wherever else it is distributed (the F-Droid repository, GitHub
 releases, the apt repository, PyPI).
 
@@ -43,13 +46,14 @@ releases, the apt repository, PyPI).
 
 E-ink is no longer the frame of the page; it is mentioned on the cards where it matters (Books,
 Feeds, PageTurn, the ThinkBook tools). An app added to the installer's list gets its card in
-section 2 or 3, in both languages; any other public project gets a card in the section of its
+section 2 or 3, in the six languages; any other public project gets a card in the section of its
 platform, or a line in section 10.
 
 ## Versions
 
 `tools/update_versions.py` reads the F-Droid repository (`index-v1.json`) and the GitHub releases
 and rewrites the version numbers and APK links of the `<article class="app">` blocks (the package
-in `<code>` is the key; a `releases/latest` link gives the desktop or release-only version). The
+in `<code>` is the key; a `releases/latest` link gives the desktop or release-only version; the desktop version is found by its word, `Desktop`,
+`Ordinateur`, `Escritorio`, `Computador` or `Компьютер`, which must stay as it is). The
 `update-versions.yml` workflow runs it every day, by hand (`gh workflow run update-versions.yml`)
 or on `repository_dispatch` (`app-updated`); it commits on `main`, which redeploys GitHub Pages.

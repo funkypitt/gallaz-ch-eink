@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Met à jour les numéros de version et les liens APK de index.html / fr.html.
+"""Met à jour les numéros de version et les liens APK des six pages (index.html = anglais, fr, de, es, pt, ru).
 
 Sources de vérité :
   - le dépôt F-Droid personnel (https://funkypitt.github.io/fdroid-repo/repo/index-v1.json) pour les
@@ -12,13 +12,13 @@ Ne touche qu'aux versions, aux noms de fichiers APK et à ce bouton ; le texte r
 import json, os, re, sys, urllib.request
 
 FDROID_INDEX = "https://funkypitt.github.io/fdroid-repo/repo/index-v1.json"
-PAGES = ["index.html", "fr.html"]
+PAGES = ["index.html", "fr.html", "de.html", "es.html", "pt.html", "ru.html"]
 BLOCK = re.compile(r'<article class="app"[^>]*>.*?</article>', re.S)   # [^>]* : les articles portent une ancre id=… depuis le 2026-09-21
 META = re.compile(r'<p class="meta">(.*?)</p>', re.S)
 PKG = re.compile(r'<code>([\w.]+)</code>')
 RELEASE_LINK = re.compile(r'github\.com/funkypitt/([\w-]+)/releases/latest')
 APK_HREF = re.compile(r'(fdroid-repo/repo/)[^"]+\.apk')
-DESKTOP_VERSION = re.compile(r'\b(Ordinateur|Desktop|Linux) v[\w.]+')
+DESKTOP_VERSION = re.compile(r'\b(Ordinateur|Desktop|Linux|Escritorio|Computador|Компьютер) v[\w.]+')
 
 
 def fetch(url, headers=None):
@@ -82,7 +82,7 @@ def update_block(block, fdroid):
         tag = latest_release(repo)
         if not tag:
             continue
-        desktop = DESKTOP_VERSION.search(new_meta)          # « Ordinateur v1.2.0 » (fr), « Desktop v1.2.0 » (en), « Linux v… » d'avant
+        desktop = DESKTOP_VERSION.search(new_meta)          # « Ordinateur v1.2.0 » (fr), « Desktop v1.2.0 » (en, de), « Escritorio v… » (es), « Computador v… » (pt), « Компьютер v… » (ru)
         if desktop:
             new_meta = new_meta.replace(desktop.group(0), f"{desktop.group(1)} v{tag}", 1)
         elif not (pkg and pkg.group(1) in fdroid):        # application distribuée par release seule (Clavier Plume)
