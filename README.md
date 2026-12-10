@@ -60,7 +60,8 @@ section 2 or 3, in the six languages; any other public project gets a card in th
 platform, or a line in section 11.
 
 Reader's Feeds and ePub Magazine Reader are no longer updated: their cards were removed on
-2026-12-10. Their last versions stay in the F-Droid repository and on GitHub.
+2026-12-10. Both were taken out of the F-Droid repository the same day; their last versions stay in the
+GitHub releases.
 
 ## Versions
 
