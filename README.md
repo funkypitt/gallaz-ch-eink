@@ -7,6 +7,10 @@ for old links), `style.css`, `img/`, `manual/`. The six pages have the same line
 order, so a change to a card is made at the same line of each; the manual exists in English and
 French only, and the other four pages link to the English one.
 
+`lang.js` sends a visitor of the home page to the page in their browser's language when there
+is one (first match in `navigator.languages`). A click on a language link is remembered and wins
+over the browser's language; the other five pages never redirect.
+
 The public address is `gallaz.ch/apps`, a 301 to this repository's GitHub Pages site
 (https://funkypitt.github.io/gallaz-ch-eink/). `gallaz.ch/eink`, the address until October 2026,
 redirects to the same place and keeps the old links alive (the app READMEs and the F-Droid
