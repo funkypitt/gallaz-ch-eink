@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy — Reader’s Phone — gallaz.ch</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;700&family=Atkinson+Hyperlegible+Mono&display=swap">
+<link rel="stylesheet" href="../style.css">
+<style>
+  article.policy { max-width: 44rem; margin: 2.5rem auto 4rem; padding: 0 1.25rem; line-height: 1.65; }
+  article.policy h1 { margin-bottom: 0.25rem; }
+  article.policy .updated { opacity: 0.72; margin-top: 0; margin-bottom: 2rem; }
+  article.policy h2 { margin-top: 2rem; margin-bottom: 0.5rem; font-size: 1.2rem; }
+  article.policy ul { padding-left: 1.25rem; }
+  article.policy li { margin-bottom: 0.45rem; }
+</style>
+</head>
+<body>
+<main>
+<header class="site">
+  <p class="title"><a href="../index.html">gallaz.ch/apps</a></p>
+</header>
+
+<article class="policy">
+  <h1>Privacy policy — Reader’s Phone</h1>
+  <p class="updated">Last updated: 10 December 2026</p>
+
+  <p>Reader’s Phone (<code>com.freedomfighter.readersphone</code>) is published by Pierre Gallaz. It is a phone application in large type for Android: incoming and outgoing calls on the whole screen, missed calls at the top until answered, contacts, a large keypad, and the list of calls. It is free, has no ads, no account and no tracking.</p>
+
+  <h2>Data the app collects</h2>
+  <p>None. The app does not collect, store on external servers, share or transmit any personal data to its publisher or to any third party, and it contains no analytics, advertising or crash-reporting library.</p>
+
+  <h2>Network use</h2>
+  <p>The Google Play edition of Reader’s Phone does not request the <code>INTERNET</code> permission and never makes any network connection.</p>
+  <p>In the F-Droid edition, optional on-phone call transcription (off by default) downloads the whisper.cpp speech model file once from <code>huggingface.co</code> when turned on; the download carries no personal identifier, and all audio and text stay on the phone.</p>
+
+  <h2>How permissions are used on the phone</h2>
+  <p>Reader’s Phone functions as your phone’s Default Phone handler when you choose it in Android’s system prompt. Every permission is used strictly on the device for core calling duties:</p>
+  <ul>
+    <li><strong>Default Phone role &amp; In-Call service</strong> (<code>CALL_PHONE</code>, <code>MANAGE_OWN_CALLS</code>, <code>READ_PHONE_STATE</code>, foreground service of type <code>phoneCall</code>): placing, receiving, holding and ending phone calls, keeping an active call notification while you use another app, and handling missed-call notifications.</li>
+    <li><strong>Call log</strong> (<code>READ_CALL_LOG</code>, <code>WRITE_CALL_LOG</code>): requested and used only while Reader’s Phone is your active default phone app, to show your recent and missed calls and to let you swipe a call entry to erase it from the phone’s call history. If you switch to another default phone app, Reader’s Phone immediately stops reading or modifying the call log.</li>
+    <li><strong>Contacts</strong> (<code>READ_CONTACTS</code>): to display your contacts (favourites, recent callers and full list) and show the caller’s name and photo when a call rings. Adding or editing a contact opens Android’s own Contacts app.</li>
+    <li><strong>Full-screen notifications &amp; display over other apps</strong> (<code>USE_FULL_SCREEN_INTENT</code>, <code>POST_NOTIFICATIONS</code>, optional <code>SYSTEM_ALERT_WINDOW</code>): to ring incoming calls on the whole screen when the phone is locked, and, if you allow it, to keep a touchable return band at the top of the screen when you leave an ongoing call for another app.</li>
+  </ul>
+
+  <h2>Data kept on the phone</h2>
+  <p>Your visual preferences (theme, typeface, text size, alignment, haptics) and which missed calls you have dismissed are stored in the app’s private storage on the phone and removed when the app is uninstalled. Android’s system backup may include those preferences according to your device’s backup settings.</p>
+
+  <h2>Children</h2>
+  <p>The app is not directed at children and collects no data from anyone.</p>
+
+  <h2>Contact</h2>
+  <p>Pierre Gallaz — <a href="mailto:pierregallaz@gmail.com">pierregallaz@gmail.com</a></p>
+</article>
+</main>
+</body>
+</html>
