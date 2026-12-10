@@ -41,8 +41,10 @@ releases, the apt repository, PyPI).
    here, needs another source before it is run again.)
 3. **Other apps on Google Play** (`#also`): every app outside the Reader's family that is on
    Google Play (Le dictionnaire Littré, Funky's 2P Games, Devine-moi, Swiss Bikers and Pedestrians
-   Map, Timer for 9Barista, Retreat Timer, Retreat Player, 4 Minutes Breathing) or about to be
-   (Clavier Plume). An app announced for Play carries
+   Map, Timer for 9Barista, Retreat Timer, Retreat Player, 4 Minutes Breathing, Javana) or about
+   to be (Clavier Plume). Javana is the one app here whose source is not published: its card says
+   so, has no source link, and its version is edited by hand (it is in neither the F-Droid
+   repository nor a GitHub release). An app announced for Play carries
    `<span class="btn soon" data-play="package">Soon on Google Play</span>` in place of the Play
    link; `tools/update_versions.py` turns it into the link the day the public Play page answers.
    An app that reaches Play moves here. The old `#meditation` anchor sits before Retreat Timer.
