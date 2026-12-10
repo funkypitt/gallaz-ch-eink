@@ -7,6 +7,8 @@ Sources de vérité :
   - la dernière release GitHub pour les applications distribuées par release (Clavier Plume, versions Linux).
   - la boutique Google Play : une application dont la fiche publique existe reçoit un bouton
     « Google Play » en tête de ses liens (ajouté une fois, jamais retiré par ce script).
+    Une fiche peut annoncer la boutique avant d'y être : <span class="btn soon" data-play="paquet">Bientôt
+    sur Google Play</span>. Le jour où la fiche publique de ce paquet répond, l'annonce devient le bouton.
 Ne touche qu'aux versions, aux noms de fichiers APK et à ce bouton ; le texte reste tel quel.
 """
 import json, os, re, sys, urllib.request
@@ -43,6 +45,7 @@ def latest_release(repo, cache={}):
 
 PLAY = "https://play.google.com/store/apps/details?id="
 LINKS = re.compile(r'(<div class="links">\n)(\s*)')
+SOON = re.compile(r'<span class="btn soon" data-play="([\w.]+)">[^<]*</span>')
 
 
 def on_play(pkg, cache={}):
@@ -76,6 +79,9 @@ def update_block(block, fdroid):
         else:
             new_meta = re.sub(r"\bv\d[\w.]*", f"v{shown}", new_meta, count=1)
         new_block = APK_HREF.sub(lambda mm: mm.group(1) + apk, new_block)
+    soon = SOON.search(new_block)
+    if soon and on_play(soon.group(1)):
+        new_block = new_block.replace(soon.group(0), f'<a class="btn" href="{PLAY}{soon.group(1)}">Google Play</a>', 1)
     if pkg and PLAY + pkg.group(1) not in new_block and on_play(pkg.group(1)):
         new_block = LINKS.sub(lambda mm: f'{mm.group(1)}{mm.group(2)}<a class="btn" href="{PLAY}{pkg.group(1)}">Google Play</a>\n{mm.group(2)}', new_block, count=1)
     for repo in RELEASE_LINK.findall(block):

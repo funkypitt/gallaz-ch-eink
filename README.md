@@ -36,28 +36,31 @@ releases, the apt repository, PyPI).
    Google Play button to a card once the app's store page exists.
 2. **The Reader's family** (`#readers`): only the Reader's apps that are on Google Play or have a
    desktop version (Launcher, Calendar, Tasks, Notes, Books, Podcasts, Scanner, Mindful Tool, Night
-   Filter). The other Reader's apps have their cards in section 6. (The cards no longer carry
+   Filter). The other Reader's apps have their cards in section 5. (The cards no longer carry
    Obtainium links since 2026-11-20: `tool/make_catalog.py` of Reader's Installer, which read them
    here, needs another source before it is run again.)
-3. **Reading, writing, playing, thinking** (`#also`): Le dictionnaire Littré, Funky's 2P Games,
-   Devine-moi, Clavier Plume.
-4. **Meditation and breathing** (`#meditation`): Retreat Timer, Player, Walk, 4 Minutes Breathing.
-5. **For older people** (`#seniors`): Tchitchi, Tchitchi Phone.
-6. **More Android apps** (`#android`): the apps on Google Play first (Swiss Bikers and Pedestrians
-   Map, Timer for 9Barista), then the other Reader's apps (Bookshop, Recorder, Audio Player, Food
-   Log, Detox, Files, Phone, Attention, Motivation), then Giant Reminders, MP4 Remixer, MP4 to MP3,
-   Tank Wars Mobile.
-7. **On the desktop** (`#desktop`): Reader's Night Filter for the desktop and the browser, the apt
+3. **Other apps on Google Play** (`#also`): every app outside the Reader's family that is on
+   Google Play (Le dictionnaire Littré, Funky's 2P Games, Devine-moi, Swiss Bikers and Pedestrians
+   Map, Timer for 9Barista, Retreat Timer, Retreat Player, 4 Minutes Breathing) or about to be
+   (Clavier Plume). An app announced for Play carries
+   `<span class="btn soon" data-play="package">Soon on Google Play</span>` in place of the Play
+   link; `tools/update_versions.py` turns it into the link the day the public Play page answers.
+   An app that reaches Play moves here. The old `#meditation` anchor sits before Retreat Timer.
+4. **For older people** (`#seniors`): Tchitchi, Tchitchi Phone.
+5. **More Android apps** (`#android`): the apps that are not on Google Play: Retreat Walk, the other
+   Reader's apps (Bookshop, Recorder, Audio Player, Food Log, Detox, Files, Phone, Attention,
+   Motivation), then Giant Reminders, MP4 Remixer, MP4 to MP3, Tank Wars Mobile.
+6. **On the desktop** (`#desktop`): Reader's Night Filter for the desktop and the browser, the apt
    repository, the first opening on Windows and macOS.
-8. **Tools for the computer** (`#tools`): the traduction toolkit, Quai, epub2md.
-9. **Browser extensions** (`#extensions`): PageTurn, Social Media Blocker.
-10. **E-ink on the ThinkBook Plus** (`#thinkbook`): Tinta4PlusU, eInk Reader.
-11. **More on GitHub** (`#more`): one line each for the smaller public projects.
+7. **Tools for the computer** (`#tools`): the traduction toolkit, Quai, epub2md.
+8. **Browser extensions** (`#extensions`): PageTurn, Social Media Blocker.
+9. **E-ink on the ThinkBook Plus** (`#thinkbook`): Tinta4PlusU, eInk Reader.
+10. **More on GitHub** (`#more`): one line each for the smaller public projects.
 
 E-ink is no longer the frame of the page; it is mentioned on the cards where it matters (Books,
 PageTurn, the ThinkBook tools). An app added to the installer's list gets its card in
 section 2 or 3, in the six languages; any other public project gets a card in the section of its
-platform, or a line in section 11.
+platform, or a line in section 10.
 
 Reader's Feeds and ePub Magazine Reader are no longer updated: their cards were removed on
 2026-12-10. Both were taken out of the F-Droid repository the same day; their last versions stay in the

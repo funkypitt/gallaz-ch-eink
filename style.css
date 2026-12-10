@@ -238,6 +238,8 @@ article.app:has(img.wide) .shots img.wide { width: 520px; }
 .btn:hover { background: var(--ink); color: var(--paper); }
 .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
 .btn.primary:hover { background: var(--accent-deep); border-color: var(--accent-deep); color: var(--on-accent); }
+/* « Bientôt sur Google Play » : une annonce, pas un lien */
+.btn.soon, .btn.soon:hover { border-style: dashed; border-color: var(--ink-2); color: var(--ink-2); background: transparent; cursor: default; }
 
 /* ---- getting the apps ----------------------------------------------------- */
 
