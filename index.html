@@ -215,10 +215,25 @@
     <p class="meta"><span>Android v1.18.0</span><span>Desktop v1.0.0</span><span>MIT</span><code>com.freedomfighter.readersrecorder</code></p>
     <p>One tap records a memo, a lecture or a conversation. The phone transcribes by itself (whisper.cpp), evens out the volume of a listening copy and can write the main points (beta): nothing leaves it. Optional export to your own WebDAV folder. On the computer: record or drop in a sound file, and it is transcribed there with the full Whisper large-v3 model, in the folder shared with the phone.</p>
     <div class="links">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.freedomfighter.readersrecorder">Google Play</a>
       <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/ReadersRecorder-v1.18.0.apk">APK</a>
       <a class="btn" href="https://github.com/funkypitt/readers-recorder-desktop/releases/latest">Windows, macOS, Linux</a>
       <a class="btn" href="https://funkypitt.github.io/apt-repo/">apt</a>
       <a class="btn" href="https://github.com/funkypitt/readers-recorder">Source</a>
+    </div>
+    </div>
+  </article>
+
+  <article class="app" id="readers-video-editor">
+    <div class="text">
+    <h2>Reader's Video Editor</h2>
+    <p class="meta"><span>Android v0.2.0</span><span>Desktop v1.17.0</span><span>MIT</span><code>com.freedomfighter.readersvideoeditor</code></p>
+    <p>Cut a video or a recording by highlighting its text. The words are transcribed on the phone or the computer — or read from a subtitle file — and shown on a page; what you highlight is kept, or cut, and a hesitation inside a kept passage can be struck out; the cuts land in the quiet between two words, each piece gets its fades, and the new file comes with a log of the cuts. On the computer (Windows, macOS, Linux): a video can also come from an address on YouTube or X, with translation and subtitles through the traduction toolkit, a subtitle editor, a square (1:1) picture and the sound cleaned up on the way out. Six languages, no account; apart from the transcription model downloaded once when you ask, nothing leaves your device.</p>
+    <div class="links">
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/ReadersVideoEditor-v0.2.0.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-video-editor/releases/latest">Windows, macOS, Linux</a>
+      <a class="btn" href="https://funkypitt.github.io/apt-repo/">apt</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-video-editor-android">Source</a>
     </div>
     </div>
   </article>
@@ -597,19 +612,7 @@
 <!-- ==================== Desktop ==================== -->
 <section class="platform" id="desktop">
   <h2>On the desktop</h2>
-  <p class="lede">Reader's Calendar, Tasks, Notes and Scanner also exist for Windows, macOS and Linux, Reader's Podcasts for Linux, and Reader's Night Filter for the desktop and the browser. The download button is on each app's card above.</p>
-
-  <article class="app" id="readers-video-editor">
-    <div class="text">
-    <h2>Reader's Video Editor</h2>
-    <p class="meta"><span>Desktop v1.16.0</span><span>MIT</span></p>
-    <p>Cut a video or a recording by highlighting its text. The words are transcribed on the computer (or read from a subtitle file) and shown on a page; what you highlight is kept, or cut; the cuts land in the quiet between two words, each piece gets its fades, and the new file comes with a log of the cuts and an edit list. The same page reads well on its own: a transcript in airy paragraphs that follows the sound, to save or copy. A video can also come from an address on YouTube or X: it is fetched with its subtitles and opens. Translation and subtitles through the traduction toolkit, a subtitle editor, a square (1:1) picture for the social networks, and the sound improved on the way out (hum and background noise removed, level to the norm). The look of the original stabilo page: a paper page, a yellow highlighter, one orange button. Six languages, nothing to install by hand; apart from that download, nothing leaves the computer.</p>
-    <div class="links">
-      <a class="btn primary" href="https://github.com/funkypitt/readers-video-editor/releases/latest">Download (Windows, macOS, Linux)</a>
-      <a class="btn" href="https://github.com/funkypitt/readers-video-editor">Source</a>
-    </div>
-    </div>
-  </article>
+  <p class="lede">Reader's Calendar, Tasks, Notes, Books, Scanner, Recorder and Video Editor also exist for Windows, macOS and Linux, Reader's Podcasts for Linux, and Reader's Night Filter for the desktop and the browser. The download button is on each app's card above.</p>
 
   <article class="app" id="readers-night-desktop">
     <div class="text">
@@ -630,7 +633,7 @@
     <pre>sudo mkdir -p /etc/apt/keyrings
 curl -fsSL https://funkypitt.github.io/apt-repo/funkypitt.gpg | sudo tee /etc/apt/keyrings/funkypitt.gpg &gt;/dev/null
 echo "deb [signed-by=/etc/apt/keyrings/funkypitt.gpg] https://funkypitt.github.io/apt-repo stable main" | sudo tee /etc/apt/sources.list.d/funkypitt.list
-sudo apt update &amp;&amp; sudo apt install readers-calendar readers-notes readers-tasks readers-scanner readers-podcasts readers-books readers-recorder</pre>
+sudo apt update &amp;&amp; sudo apt install readers-calendar readers-notes readers-tasks readers-scanner readers-podcasts readers-books readers-recorder readers-video-editor</pre>
     <p>Arch Linux: each app's repository has a PKGBUILD. Details at <a href="https://funkypitt.github.io/apt-repo/">funkypitt.github.io/apt-repo</a>.</p>
   </section>
 

@@ -215,10 +215,25 @@
     <p class="meta"><span>Android v1.18.0</span><span>Ordinateur v1.0.0</span><span>MIT</span><code>com.freedomfighter.readersrecorder</code></p>
     <p>Un toucher enregistre un mémo, une conférence ou une conversation. Le téléphone transcrit lui-même (whisper.cpp), égalise le volume d'une copie d'écoute et peut écrire les points principaux (beta) : rien ne le quitte. Export facultatif vers votre propre dossier WebDAV. Sur l'ordinateur : enregistrez ou déposez un fichier son, il y est transcrit avec le modèle Whisper large-v3 complet, dans le dossier partagé avec le téléphone.</p>
     <div class="links">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.freedomfighter.readersrecorder">Google Play</a>
       <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/ReadersRecorder-v1.18.0.apk">APK</a>
       <a class="btn" href="https://github.com/funkypitt/readers-recorder-desktop/releases/latest">Windows, macOS, Linux</a>
       <a class="btn" href="https://funkypitt.github.io/apt-repo/">apt</a>
       <a class="btn" href="https://github.com/funkypitt/readers-recorder">Code source</a>
+    </div>
+    </div>
+  </article>
+
+  <article class="app" id="readers-video-editor">
+    <div class="text">
+    <h2>Reader's Video Editor</h2>
+    <p class="meta"><span>Android v0.2.0</span><span>Ordinateur v1.17.0</span><span>MIT</span><code>com.freedomfighter.readersvideoeditor</code></p>
+    <p>Monter une vidéo ou un enregistrement en surlignant son texte. Les mots sont transcrits sur le téléphone ou l'ordinateur — ou lus dans un fichier de sous-titres — et affichés sur une page&nbsp;; ce que vous surlignez est gardé, ou coupé, et une hésitation à l'intérieur d'un passage gardé peut être rayée&nbsp;; les coupes tombent dans le silence entre deux mots, chaque passage reçoit ses fondus, et le nouveau fichier vient avec un journal des coupes. Sur l'ordinateur (Windows, macOS, Linux)&nbsp;: une vidéo peut aussi venir d'une adresse YouTube ou X, avec traduction et sous-titres par le traduction toolkit, éditeur de sous-titres, image carrée (1:1) et son nettoyé à la sortie. Six langues, aucun compte&nbsp;; hors le modèle de transcription téléchargé une fois à votre demande, rien ne quitte l'appareil.</p>
+    <div class="links">
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/ReadersVideoEditor-v0.2.0.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-video-editor/releases/latest">Windows, macOS, Linux</a>
+      <a class="btn" href="https://funkypitt.github.io/apt-repo/">apt</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-video-editor-android">Code source</a>
     </div>
     </div>
   </article>
@@ -597,19 +612,7 @@
 <!-- ==================== Desktop ==================== -->
 <section class="platform" id="desktop">
   <h2>Sur l'ordinateur</h2>
-  <p class="lede">Reader's Calendar, Tasks, Notes et Scanner existent aussi pour Windows, macOS et Linux, Reader's Podcasts pour Linux, et Reader's Night Filter pour l'ordinateur et le navigateur. Le bouton de téléchargement est sur la fiche de chaque application, plus haut.</p>
-
-  <article class="app" id="readers-video-editor">
-    <div class="text">
-    <h2>Reader's Video Editor</h2>
-    <p class="meta"><span>Ordinateur v1.16.0</span><span>MIT</span></p>
-    <p>Monter une vidéo ou un enregistrement en surlignant son texte. Les mots sont transcrits sur l'ordinateur (ou lus dans un fichier de sous-titres) et affichés sur une page&nbsp;; ce que vous surlignez est gardé, ou coupé&nbsp;; les coupes tombent dans le silence entre deux mots, chaque passage reçoit ses fondus, et le nouveau fichier vient avec un journal des coupes et une liste de montage. La même page se lit aussi pour elle-même&nbsp;: une transcription en paragraphes aérés qui suit le son, à enregistrer ou copier. Une vidéo peut aussi venir d'une adresse YouTube ou X&nbsp;: elle est téléchargée avec ses sous-titres et s'ouvre. Traduction et sous-titres par le traduction toolkit, un éditeur de sous-titres, une image carrée (1:1) pour les réseaux sociaux, et le son amélioré à la sortie (ronflette et bruit de fond retirés, niveau à la norme). L'allure de la page stabilo d'origine&nbsp;: une page papier, un stabilo jaune, un seul bouton orange. Six langues, rien à installer à la main&nbsp;; hors ce téléchargement, rien ne quitte l'ordinateur.</p>
-    <div class="links">
-      <a class="btn primary" href="https://github.com/funkypitt/readers-video-editor/releases/latest">Télécharger (Windows, macOS, Linux)</a>
-      <a class="btn" href="https://github.com/funkypitt/readers-video-editor">Source</a>
-    </div>
-    </div>
-  </article>
+  <p class="lede">Reader's Calendar, Tasks, Notes, Books, Scanner, Recorder et Video Editor existent aussi pour Windows, macOS et Linux, Reader's Podcasts pour Linux, et Reader's Night Filter pour l'ordinateur et le navigateur. Le bouton de téléchargement est sur la fiche de chaque application, plus haut.</p>
 
   <article class="app" id="readers-night-desktop">
     <div class="text">
@@ -630,7 +633,7 @@
     <pre>sudo mkdir -p /etc/apt/keyrings
 curl -fsSL https://funkypitt.github.io/apt-repo/funkypitt.gpg | sudo tee /etc/apt/keyrings/funkypitt.gpg &gt;/dev/null
 echo "deb [signed-by=/etc/apt/keyrings/funkypitt.gpg] https://funkypitt.github.io/apt-repo stable main" | sudo tee /etc/apt/sources.list.d/funkypitt.list
-sudo apt update &amp;&amp; sudo apt install readers-calendar readers-notes readers-tasks readers-scanner readers-podcasts readers-books readers-recorder</pre>
+sudo apt update &amp;&amp; sudo apt install readers-calendar readers-notes readers-tasks readers-scanner readers-podcasts readers-books readers-recorder readers-video-editor</pre>
     <p>Arch Linux : le dépôt de chaque application contient un PKGBUILD. Détails sur <a href="https://funkypitt.github.io/apt-repo/">funkypitt.github.io/apt-repo</a>.</p>
   </section>
 

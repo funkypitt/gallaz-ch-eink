@@ -215,10 +215,25 @@
     <p class="meta"><span>Android v1.18.0</span><span>Escritorio v1.0.0</span><span>MIT</span><code>com.freedomfighter.readersrecorder</code></p>
     <p>Un toque graba una nota de voz, una conferencia o una conversación. El teléfono transcribe por sí solo (whisper.cpp), nivela el volumen de una copia para escuchar y puede redactar los puntos principales (beta): nada sale de él. Exportación opcional a tu propia carpeta WebDAV. En el ordenador: graba o suelta un archivo de sonido y se transcribe allí con el modelo Whisper large-v3 completo, en la carpeta compartida con el teléfono.</p>
     <div class="links">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.freedomfighter.readersrecorder">Google Play</a>
       <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/ReadersRecorder-v1.18.0.apk">APK</a>
       <a class="btn" href="https://github.com/funkypitt/readers-recorder-desktop/releases/latest">Windows, macOS, Linux</a>
       <a class="btn" href="https://funkypitt.github.io/apt-repo/">apt</a>
       <a class="btn" href="https://github.com/funkypitt/readers-recorder">Código fuente</a>
+    </div>
+    </div>
+  </article>
+
+  <article class="app" id="readers-video-editor">
+    <div class="text">
+    <h2>Reader's Video Editor</h2>
+    <p class="meta"><span>Android v0.2.0</span><span>Escritorio v1.17.0</span><span>MIT</span><code>com.freedomfighter.readersvideoeditor</code></p>
+    <p>Corta un video o una grabación resaltando su texto. Las palabras se transcriben en el teléfono o en la computadora —o se leen de un archivo de subtítulos— y se muestran en una página; lo que resaltas se conserva, o se corta, y una vacilación dentro de un pasaje conservado puede tacharse; los cortes caen en el silencio entre dos palabras, cada fragmento recibe sus fundidos, y el archivo nuevo viene con un registro de los cortes. En la computadora (Windows, macOS, Linux): un video también puede venir de una dirección de YouTube o X, con traducción y subtítulos mediante el Traduction toolkit, editor de subtítulos, imagen cuadrada (1:1) y sonido limpio al exportar. Seis idiomas, sin cuenta; aparte del modelo de transcripción descargado una sola vez cuando lo pides, nada sale de tu dispositivo.</p>
+    <div class="links">
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/ReadersVideoEditor-v0.2.0.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-video-editor/releases/latest">Windows, macOS, Linux</a>
+      <a class="btn" href="https://funkypitt.github.io/apt-repo/">apt</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-video-editor-android">Código fuente</a>
     </div>
     </div>
   </article>
@@ -597,19 +612,7 @@
 <!-- ==================== Desktop ==================== -->
 <section class="platform" id="desktop">
   <h2>En el escritorio</h2>
-  <p class="lede">Reader's Calendar, Tasks, Notes y Scanner existen también para Windows, macOS y Linux; Reader's Podcasts, para Linux; y Reader's Night Filter, para el escritorio y el navegador. El botón de descarga está en la ficha de cada app, más arriba.</p>
-
-  <article class="app" id="readers-video-editor">
-    <div class="text">
-    <h2>Reader's Video Editor</h2>
-    <p class="meta"><span>Escritorio v1.16.0</span><span>MIT</span></p>
-    <p>Corta un video o una grabación resaltando su texto. Las palabras se transcriben en la computadora (o se leen de un archivo de subtítulos) y se muestran en una página; lo que resaltas se conserva, o se corta; los cortes caen en el silencio entre dos palabras, cada fragmento recibe sus fundidos, y el archivo nuevo viene con un registro de los cortes y una lista de edición. La misma página se lee bien por sí sola: una transcripción en párrafos aireados que sigue al sonido, para guardar o copiar. Un video también puede venir de una dirección de YouTube o X: se descarga con sus subtítulos y se abre. Traducción y subtítulos mediante el Traduction toolkit, un editor de subtítulos, una imagen cuadrada (1:1) para las redes sociales, y el sonido mejorado al exportar (sin zumbido ni ruido de fondo, con el nivel normalizado). El aspecto de la página de resaltador original: una hoja de papel, un resaltador amarillo, un solo botón naranja. Seis idiomas, nada que instalar a mano; aparte de esa descarga, nada sale de la computadora.</p>
-    <div class="links">
-      <a class="btn primary" href="https://github.com/funkypitt/readers-video-editor/releases/latest">Descargar (Windows, macOS, Linux)</a>
-      <a class="btn" href="https://github.com/funkypitt/readers-video-editor">Código fuente</a>
-    </div>
-    </div>
-  </article>
+  <p class="lede">Reader's Calendar, Tasks, Notes, Books, Scanner, Recorder y Video Editor existen también para Windows, macOS y Linux; Reader's Podcasts, para Linux; y Reader's Night Filter, para el escritorio y el navegador. El botón de descarga está en la ficha de cada app, más arriba.</p>
 
   <article class="app" id="readers-night-desktop">
     <div class="text">
@@ -630,7 +633,7 @@
     <pre>sudo mkdir -p /etc/apt/keyrings
 curl -fsSL https://funkypitt.github.io/apt-repo/funkypitt.gpg | sudo tee /etc/apt/keyrings/funkypitt.gpg &gt;/dev/null
 echo "deb [signed-by=/etc/apt/keyrings/funkypitt.gpg] https://funkypitt.github.io/apt-repo stable main" | sudo tee /etc/apt/sources.list.d/funkypitt.list
-sudo apt update &amp;&amp; sudo apt install readers-calendar readers-notes readers-tasks readers-scanner readers-podcasts readers-books readers-recorder</pre>
+sudo apt update &amp;&amp; sudo apt install readers-calendar readers-notes readers-tasks readers-scanner readers-podcasts readers-books readers-recorder readers-video-editor</pre>
     <p>Arch Linux: el repositorio de cada app incluye un PKGBUILD. Más detalles en <a href="https://funkypitt.github.io/apt-repo/">funkypitt.github.io/apt-repo</a>.</p>
   </section>
 

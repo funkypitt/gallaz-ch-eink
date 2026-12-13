@@ -215,10 +215,25 @@
     <p class="meta"><span>Android v1.18.0</span><span>Компьютер v1.0.0</span><span>MIT</span><code>com.freedomfighter.readersrecorder</code></p>
     <p>Одно касание — и записывается заметка, лекция или разговор. Телефон сам расшифровывает запись (whisper.cpp), выравнивает громкость в копии для прослушивания и может выписать главное (бета). С телефона ничего не уходит. При желании записи выгружаются в вашу папку WebDAV. На компьютере: запишите звук или перетащите аудиофайл — он расшифровывается там же полной моделью Whisper large-v3, в папке, общей с телефоном.</p>
     <div class="links">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.freedomfighter.readersrecorder">Google Play</a>
       <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/ReadersRecorder-v1.18.0.apk">APK</a>
       <a class="btn" href="https://github.com/funkypitt/readers-recorder-desktop/releases/latest">Windows, macOS, Linux</a>
       <a class="btn" href="https://funkypitt.github.io/apt-repo/">apt</a>
       <a class="btn" href="https://github.com/funkypitt/readers-recorder">Исходный код</a>
+    </div>
+    </div>
+  </article>
+
+  <article class="app" id="readers-video-editor">
+    <div class="text">
+    <h2>Reader's Video Editor</h2>
+    <p class="meta"><span>Android v0.2.0</span><span>Компьютер v1.17.0</span><span>MIT</span><code>com.freedomfighter.readersvideoeditor</code></p>
+    <p>Монтаж видео или аудиозаписи выделением текста. Слова расшифровываются на телефоне или компьютере — либо читаются из файла субтитров — и показываются на странице; то, что вы выделите, остаётся или вырезается, а заминку внутри оставленного фрагмента можно вычеркнуть; склейки попадают в тишину между словами, каждый фрагмент получает плавные переходы, а к новому файлу прилагается журнал склеек. На компьютере (Windows, macOS, Linux): видео можно открыть и по адресу на YouTube или X — с переводом и субтитрами через traduction toolkit, редактором субтитров, квадратным кадром (1:1) и очисткой звука при экспорте. Шесть языков, без учётной записи; кроме модели распознавания, скачиваемой один раз по вашему запросу, с устройства ничего не уходит.</p>
+    <div class="links">
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/ReadersVideoEditor-v0.2.0.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-video-editor/releases/latest">Windows, macOS, Linux</a>
+      <a class="btn" href="https://funkypitt.github.io/apt-repo/">apt</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-video-editor-android">Исходный код</a>
     </div>
     </div>
   </article>
@@ -597,19 +612,7 @@
 <!-- ==================== Desktop ==================== -->
 <section class="platform" id="desktop">
   <h2>На компьютере</h2>
-  <p class="lede">Reader's Calendar, Tasks, Notes и Scanner есть также для Windows, macOS и Linux, Reader's Podcasts — для Linux, а Reader's Night Filter — для компьютера и браузера. Кнопка загрузки находится в карточке каждого приложения выше.</p>
-
-  <article class="app" id="readers-video-editor">
-    <div class="text">
-    <h2>Reader's Video Editor</h2>
-    <p class="meta"><span>Компьютер v1.16.0</span><span>MIT</span></p>
-    <p>Монтаж видео или аудиозаписи выделением текста. Слова расшифровываются на компьютере (или читаются из файла субтитров) и показываются на странице; то, что вы выделите, остаётся — или вырезается. Склейки попадают в тишину между двумя словами, каждый фрагмент получает плавное начало и конец, а к новому файлу прилагаются журнал склеек и монтажный лист. Эту же страницу удобно просто читать: расшифровка с просторными абзацами, которая следует за звуком; её можно сохранить или скопировать. Видео можно взять и по адресу на YouTube или X: оно скачивается вместе с субтитрами и открывается. Перевод и субтитры через traduction toolkit, редактор субтитров, квадратный кадр (1:1) для соцсетей и улучшение звука при экспорте (убираются гул и фоновый шум, громкость приводится к норме). Оформление — как у исходной «страницы с маркером»: бумажный лист, жёлтый маркер, одна оранжевая кнопка. Шесть языков, вручную ничего устанавливать не нужно; кроме этой загрузки, с компьютера ничего не уходит.</p>
-    <div class="links">
-      <a class="btn primary" href="https://github.com/funkypitt/readers-video-editor/releases/latest">Скачать (Windows, macOS, Linux)</a>
-      <a class="btn" href="https://github.com/funkypitt/readers-video-editor">Исходный код</a>
-    </div>
-    </div>
-  </article>
+  <p class="lede">Reader's Calendar, Tasks, Notes, Books, Scanner, Recorder и Video Editor есть также для Windows, macOS и Linux, Reader's Podcasts — для Linux, а Reader's Night Filter — для компьютера и браузера. Кнопка загрузки находится в карточке каждого приложения выше.</p>
 
   <article class="app" id="readers-night-desktop">
     <div class="text">
@@ -630,7 +633,7 @@
     <pre>sudo mkdir -p /etc/apt/keyrings
 curl -fsSL https://funkypitt.github.io/apt-repo/funkypitt.gpg | sudo tee /etc/apt/keyrings/funkypitt.gpg &gt;/dev/null
 echo "deb [signed-by=/etc/apt/keyrings/funkypitt.gpg] https://funkypitt.github.io/apt-repo stable main" | sudo tee /etc/apt/sources.list.d/funkypitt.list
-sudo apt update &amp;&amp; sudo apt install readers-calendar readers-notes readers-tasks readers-scanner readers-podcasts readers-books readers-recorder</pre>
+sudo apt update &amp;&amp; sudo apt install readers-calendar readers-notes readers-tasks readers-scanner readers-podcasts readers-books readers-recorder readers-video-editor</pre>
     <p>Arch Linux: в репозитории каждого приложения есть PKGBUILD. Подробности на <a href="https://funkypitt.github.io/apt-repo/">funkypitt.github.io/apt-repo</a>.</p>
   </section>
 
