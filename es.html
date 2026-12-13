@@ -209,6 +209,20 @@
     <p class="shots"><img src="img/com.freedomfighter.readersscanner-1.png" alt="" loading="lazy"><img src="img/com.freedomfighter.readersscanner-2.png" alt="" loading="lazy"><img class="wide" src="img/com.freedomfighter.readersscanner-desktop.png" alt="" loading="lazy"></p>
   </article>
 
+  <article class="app" id="readers-recorder">
+    <div class="text">
+    <h2>Reader's Recorder</h2>
+    <p class="meta"><span>Android v1.18.0</span><span>Escritorio v1.0.0</span><span>MIT</span><code>com.freedomfighter.readersrecorder</code></p>
+    <p>Un toque graba una nota de voz, una conferencia o una conversación. El teléfono transcribe por sí solo (whisper.cpp), nivela el volumen de una copia para escuchar y puede redactar los puntos principales (beta): nada sale de él. Exportación opcional a tu propia carpeta WebDAV. En el ordenador: graba o suelta un archivo de sonido y se transcribe allí con el modelo Whisper large-v3 completo, en la carpeta compartida con el teléfono.</p>
+    <div class="links">
+      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/ReadersRecorder-v1.18.0.apk">APK</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-recorder-desktop/releases/latest">Windows, macOS, Linux</a>
+      <a class="btn" href="https://funkypitt.github.io/apt-repo/">apt</a>
+      <a class="btn" href="https://github.com/funkypitt/readers-recorder">Código fuente</a>
+    </div>
+    </div>
+  </article>
+
   <article class="app" id="readers-mindful">
     <div class="text">
     <h2>Reader's Mindful Tool</h2>
@@ -443,18 +457,6 @@
     <p class="shots"><img src="img/com.freedomfighter.readersbookshop-1.png" alt="" loading="lazy"></p>
   </article>
 
-  <article class="app" id="readers-recorder">
-    <div class="text">
-    <h2>Reader's Recorder</h2>
-    <p class="meta"><span>v1.18.0</span><span>MIT</span><code>com.freedomfighter.readersrecorder</code></p>
-    <p>Un toque graba una nota de voz, una conferencia o una conversación. El teléfono transcribe por sí solo (whisper.cpp), nivela el volumen de una copia para escuchar y puede redactar los puntos principales (beta): nada sale de él. Exportación opcional a tu propia carpeta WebDAV.</p>
-    <div class="links">
-      <a class="btn" href="https://funkypitt.github.io/fdroid-repo/repo/ReadersRecorder-v1.18.0.apk">APK</a>
-      <a class="btn" href="https://github.com/funkypitt/readers-recorder">Código fuente</a>
-    </div>
-    </div>
-  </article>
-
   <article class="app" id="readers-audio">
     <div class="text">
     <h2>Reader's Audio Player</h2>
@@ -628,7 +630,7 @@
     <pre>sudo mkdir -p /etc/apt/keyrings
 curl -fsSL https://funkypitt.github.io/apt-repo/funkypitt.gpg | sudo tee /etc/apt/keyrings/funkypitt.gpg &gt;/dev/null
 echo "deb [signed-by=/etc/apt/keyrings/funkypitt.gpg] https://funkypitt.github.io/apt-repo stable main" | sudo tee /etc/apt/sources.list.d/funkypitt.list
-sudo apt update &amp;&amp; sudo apt install readers-calendar readers-notes readers-tasks readers-scanner readers-podcasts readers-books</pre>
+sudo apt update &amp;&amp; sudo apt install readers-calendar readers-notes readers-tasks readers-scanner readers-podcasts readers-books readers-recorder</pre>
     <p>Arch Linux: el repositorio de cada app incluye un PKGBUILD. Más detalles en <a href="https://funkypitt.github.io/apt-repo/">funkypitt.github.io/apt-repo</a>.</p>
   </section>
 
