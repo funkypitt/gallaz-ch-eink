@@ -9,9 +9,12 @@ Sources de vérité :
     « Google Play » en tête de ses liens (ajouté une fois, jamais retiré par ce script).
     Une fiche peut annoncer la boutique avant d'y être : <span class="btn soon" data-play="paquet">Bientôt
     sur Google Play</span>. Le jour où la fiche publique de ce paquet répond, l'annonce devient le bouton.
-Ne touche qu'aux versions, aux noms de fichiers APK et à ce bouton ; le texte reste tel quel.
+  - l'App Store : une application de la table APPLE reçoit de même un bouton « App Store » le jour où sa
+    fiche publique existe (mettre la table à jour pour une nouvelle application iPhone). Celles qui ne sont
+    ni sur F-Droid ni en release GitHub (Javana, Les méditations) prennent aussi leur version de là.
+Ne touche qu'aux versions, aux noms de fichiers APK et à ces boutons ; le texte reste tel quel.
 """
-import json, os, re, sys, urllib.request
+import difflib, json, os, re, sys, urllib.request
 
 FDROID_INDEX = "https://funkypitt.github.io/fdroid-repo/repo/index-v1.json"
 PAGES = ["index.html", "fr.html", "de.html", "es.html", "pt.html", "ru.html"]
@@ -60,6 +63,34 @@ def on_play(pkg, cache={}):
     return cache[pkg]
 
 
+# L'adresse sans pays mène à la boutique américaine quand on l'ouvre sur un ordinateur : une application absente
+# des États-Unis (Javana) y répond 404, d'où l'adresse suisse pour elle.
+APP_STORE = "https://apps.apple.com/app/id"
+NOT_IN_US = {"ch.gallaz.javana": "https://apps.apple.com/ch/app/id"}
+APPLE = {                                      # <code>paquet Android</code> de la fiche → identifiant App Store
+    "enpleineconscience.lesmeditations": "1059249936",
+    "ch.littre.littre_app": "6836676723",
+    "com.local2p.games": "6832586736",
+    "com.freedomfighter.devinemoi": "6836700041",
+    "ch.gallaz.javana": "6845996227",
+    "com.freedomfighter.baristatimer": "6836684242",
+    "com.freedomfighter.boxbreathing": "6832586594",
+}
+PLAY_BTN = re.compile(r'( *)<a class="btn" href="https://play\.google\.com/[^"]+">Google Play</a>\n')
+
+
+def apple_version(pkg, cache={}):
+    """Version publiée sur l'App Store suisse, ou None (pas publiée, ou panne : on réessaiera demain)."""
+    if pkg not in cache:
+        try:
+            res = json.loads(fetch(f"https://itunes.apple.com/lookup?id={APPLE[pkg]}&country=ch"))["results"]
+            cache[pkg] = res[0]["version"] if res else None
+        except Exception as e:
+            print(f"  (App Store injoignable pour {pkg} : {e})", file=sys.stderr)
+            cache[pkg] = None
+    return cache[pkg]
+
+
 def display(version_name):
     return version_name.split("-")[0]          # « 0.2.24-magazine » s'affiche « 0.2.24 »
 
@@ -84,6 +115,12 @@ def update_block(block, fdroid):
         new_block = new_block.replace(soon.group(0), f'<a class="btn" href="{PLAY}{soon.group(1)}">Google Play</a>', 1)
     if pkg and PLAY + pkg.group(1) not in new_block and on_play(pkg.group(1)):
         new_block = LINKS.sub(lambda mm: f'{mm.group(1)}{mm.group(2)}<a class="btn" href="{PLAY}{pkg.group(1)}">Google Play</a>\n{mm.group(2)}', new_block, count=1)
+    if pkg and pkg.group(1) in APPLE and apple_version(pkg.group(1)):
+        url = NOT_IN_US.get(pkg.group(1), APP_STORE) + APPLE[pkg.group(1)]
+        if url not in new_block:
+            new_block = PLAY_BTN.sub(lambda mm: f'{mm.group(0)}{mm.group(1)}<a class="btn" href="{url}">App Store</a>\n', new_block, count=1)
+        if pkg.group(1) not in fdroid and not RELEASE_LINK.search(block):
+            new_meta = re.sub(r"\bv\d[\w.]*", f"v{apple_version(pkg.group(1))}", new_meta, count=1)
     for repo in RELEASE_LINK.findall(block):
         tag = latest_release(repo)
         if not tag:
@@ -108,9 +145,9 @@ def main():
         if new != text:
             open(page, "w", encoding="utf-8").write(new)
             changed = True
-            for a, b in zip(text.splitlines(), new.splitlines()):
-                if a != b:
-                    print(f"{page}: {a.strip()}\n{' ' * len(page)}→ {b.strip()}")
+            for line in difflib.unified_diff(text.splitlines(), new.splitlines(), lineterm="", n=0):
+                if line[:1] in "+-" and line[:3] not in ("+++", "---"):
+                    print(f"{page}: {line[0]} {line[1:].strip()}")
     print("modifié" if changed else "rien à changer")
 
 
