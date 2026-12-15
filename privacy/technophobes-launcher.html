@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy — Technophobe’s Launcher — gallaz.ch</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;700&family=Atkinson+Hyperlegible+Mono&display=swap">
+<link rel="stylesheet" href="../style.css">
+<style>
+  article.policy { max-width: 44rem; margin: 2.5rem auto 4rem; padding: 0 1.25rem; line-height: 1.65; }
+  article.policy h1 { margin-bottom: 0.25rem; }
+  article.policy .updated { opacity: 0.72; margin-top: 0; margin-bottom: 2rem; }
+  article.policy h2 { margin-top: 2rem; margin-bottom: 0.5rem; font-size: 1.2rem; }
+  article.policy ul { padding-left: 1.25rem; }
+  article.policy li { margin-bottom: 0.45rem; }
+</style>
+</head>
+<body>
+<main>
+<header class="site">
+  <p class="title"><a href="../index.html">gallaz.ch/apps</a></p>
+</header>
+
+<article class="policy">
+  <h1>Privacy policy — Technophobe’s Launcher</h1>
+  <p class="updated">Last updated: 15 December 2026</p>
+
+  <p>Technophobe’s Launcher (<code>com.freedomfighter.tchitchi</code>, shown on the phone as “Tchitchi”) is published by Pierre Gallaz. It is a home screen for older people on Android: large colourful tiles, locked against changes made by mistake, with a phone in large type built in. It is free, has no ads, no account and no tracking.</p>
+
+  <h2>Data the app collects</h2>
+  <p>None. The app does not collect, share or transmit any personal data to its publisher or to any third party, and it contains no analytics, advertising or crash-reporting library.</p>
+
+  <h2>Network use</h2>
+  <p>The app connects to the internet for one thing only, the weather tile, and only if you add that tile. It then asks a weather service for the forecast of the place you chose, or of your approximate position if you chose “automatic”: Open-Meteo (<code>api.open-meteo.com</code>, <code>geocoding-api.open-meteo.com</code>) and, for places in Switzerland, MeteoSwiss (<code>app-prod-ws.meteoswiss-app.ch</code>) with the federal geoportal (<code>api3.geo.admin.ch</code>) to find the postcode. These requests carry the name or coordinates of the place and nothing that identifies you or your phone. Nothing else is ever sent.</p>
+
+  <h2>How permissions are used on the phone</h2>
+  <ul>
+    <li><strong>List of installed apps</strong> (<code>QUERY_ALL_PACKAGES</code>): a home screen has to show and open every app on the phone. The list stays on the phone.</li>
+    <li><strong>Default Phone role &amp; In-Call service</strong> (<code>CALL_PHONE</code>, <code>MANAGE_OWN_CALLS</code>, <code>READ_PHONE_STATE</code>, foreground service of type <code>phoneCall</code>): if you choose the app as your phone app in Android’s own prompt, it places, receives and ends calls, shows them on the whole screen and keeps the call’s notification while you use another app.</li>
+    <li><strong>Call log</strong> (<code>READ_CALL_LOG</code>, <code>WRITE_CALL_LOG</code>): requested and used only while the app is your default phone app, to show recent and missed calls and to let you erase an entry. If another app becomes the phone app, the call log is no longer read.</li>
+    <li><strong>Contacts</strong> (<code>READ_CONTACTS</code>): to list your contacts in the phone screen, show who is calling, and make a tile that calls one person. When you make such a tile, that person’s photo is copied into the app’s private storage.</li>
+    <li><strong>Notification access</strong> (optional, granted by you in Android’s settings): for the messages tile, which shows who wrote and what (WhatsApp, Telegram, Signal, SMS…). The last three messages or calls of each app are kept in a private file on the phone, left out of backups; they are never sent anywhere.</li>
+    <li><strong>Approximate location</strong> (<code>ACCESS_COARSE_LOCATION</code>, optional): only for the weather tile set to “automatic”.</li>
+    <li><strong>Calendar</strong> (<code>READ_CALENDAR</code>, optional): only for the agenda tile, which shows your next events.</li>
+    <li><strong>Usage access</strong> (optional, granted by you in Android’s settings): only for the list of recently used apps.</li>
+    <li><strong>Full-screen notifications &amp; display over other apps</strong> (<code>USE_FULL_SCREEN_INTENT</code>, <code>POST_NOTIFICATIONS</code>, optional <code>SYSTEM_ALERT_WINDOW</code>): to ring incoming calls on the whole screen and, if you allow it, to keep a band at the top of the screen that brings you back to a call in progress.</li>
+    <li><strong>Uninstalling an app</strong> (<code>REQUEST_DELETE_PACKAGES</code>): when you ask to uninstall an app from the home screen, Android’s own confirmation is opened.</li>
+  </ul>
+
+  <h2>Data kept on the phone</h2>
+  <p>Your home screen (tiles, colours, names), your settings and which missed calls you have seen are stored in the app’s private storage and removed when the app is uninstalled. Android’s system backup may include the home screen and the settings according to your device’s backup settings. A copy of the home screen can be saved to a file of your choice, only when you ask for it.</p>
+
+  <h2>Children</h2>
+  <p>The app is not directed at children and collects no data from anyone.</p>
+
+  <h2>Contact</h2>
+  <p>Pierre Gallaz — <a href="mailto:pierregallaz@gmail.com">pierregallaz@gmail.com</a></p>
+</article>
+</main>
+</body>
+</html>
