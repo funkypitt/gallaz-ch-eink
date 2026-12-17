@@ -17,13 +17,17 @@ redirects to the same place and keeps the old links alive (the app READMEs and t
 metadata still point at it). `redirect-gallaz.ch/` holds the two redirections (`eink/` and
 `apps/`), dropped once by FTP on gallaz.ch; nothing else ever goes through FTP.
 
-The look (since 2026-10-04): the apps are black-and-white screens full of words, so the page is
-the pale paper around them — a hero with four real phone screenshots stepped down the right, a
-sticky rail of sections on the left, each app a row of words with its screens beside them (under
-them when a desktop window is shown), one accent colour for what can be clicked, light and dark
-themes. One typeface, Atkinson Hyperlegible (Google Fonts), chosen because it was drawn for
-low-vision readers. No JavaScript. `tools/restyle.py` is the one-off script that produced the
-markup from the previous single-column version, kept for the record.
+The look (since 2026-12-17): the official Google Play and App Store badges at the top, leading to
+the developer pages of the two stores; then grids of big app icons, each with a name, one sentence,
+the store buttons (black), and the APK, desktop and source links in small below. No screenshots on the cards: the
+stores have them. Installation instructions are folded (`details.install`). One typeface,
+Atkinson Hyperlegible (Google Fonts); light and dark themes. On a phone, the icon sits beside the
+words. The markup of a card's links is plain (`a.btn` in `div.links`); `style.css` decides from the
+address which ones are buttons. `tools/simplify.py` (and `tools/restyle.py` before it) are the one-off
+scripts that produced the markup, kept for the record.
+
+A new card needs its icon in `img/icons/<package>.png` (256 px square, no rounded corners) and a
+`data-pkg="<package>"` on its `<article class="app">`.
 
 ## What's listed, in this order
 
@@ -31,15 +35,12 @@ Everything public and of use beyond the author's circle, in the six languages, e
 to its GitHub repository and to wherever else it is distributed (the F-Droid repository, GitHub
 releases, the apt repository, PyPI).
 
-1. **Getting the apps** (`#get`): two ways, Google Play (`#play`) and the F-Droid repository
-   (`#fdroid`), then the APK file as a last resort (`#apk`). `tools/update_versions.py` adds a
-   Google Play button to a card once the app's store page exists.
-2. **The Reader's family** (`#readers`): only the Reader's apps that are on Google Play or have a
-   desktop version (Launcher, Calendar, Tasks, Notes, Books, Podcasts, Scanner, Mindful Tool, Night
-   Filter). The other Reader's apps have their cards in section 5. (The cards no longer carry
+1. **The Reader's family** (`#readers`): only the Reader's apps that are on Google Play or have a
+   desktop version (Launcher, Calendar, Tasks, Notes, Books, Podcasts, Scanner, Recorder, Phone, Mindful Tool,
+   Video Editor, Night Filter). The other Reader's apps have their cards in section 4. (The cards no longer carry
    Obtainium links since 2026-11-20: `tool/make_catalog.py` of Reader's Installer, which read them
    here, needs another source before it is run again.)
-3. **Other apps on Google Play** (`#also`): every app outside the Reader's family that is on
+2. **Other apps on Google Play** (`#also`): every app outside the Reader's family that is on
    Google Play (Le dictionnaire Littré, Funky's 2P Games, Devine-moi, Swiss Bikers and Pedestrians
    Map, Timer for 9Barista, Retreat Timer, Retreat Player, 4 Minutes Breathing, Javana) or about
    to be (Clavier Plume). Javana is the one app here whose source is not published: its card says
@@ -48,10 +49,13 @@ releases, the apt repository, PyPI).
    `<span class="btn soon" data-play="package">Soon on Google Play</span>` in place of the Play
    link; `tools/update_versions.py` turns it into the link the day the public Play page answers.
    An app that reaches Play moves here. The old `#meditation` anchor sits before Retreat Timer.
-4. **For older people** (`#seniors`): Tchitchi, Tchitchi Phone.
-5. **More Android apps** (`#android`): the apps that are not on Google Play: Retreat Walk, the other
-   Reader's apps (Bookshop, Recorder, Audio Player, Food Log, Detox, Files, Phone, Attention,
+3. **For older people** (`#seniors`): Tchitchi, Tchitchi Phone.
+4. **More Android apps** (`#android`): the apps that are not on Google Play: Retreat Walk, the other
+   Reader's apps (Bookshop, Audio Player, Food Log, Detox, Files, Attention,
    Motivation), then Giant Reminders, MP4 Remixer, MP4 to MP3, Tank Wars Mobile.
+5. **Getting the apps** (`#get`): the two stores (`#play`), the F-Droid repository (`#fdroid`), the APK
+   file as a last resort (`#apk`). `tools/update_versions.py` adds a Google Play or App Store button to
+   a card once the app's store page exists.
 6. **On the desktop** (`#desktop`): Reader's Night Filter for the desktop and the browser, the apt
    repository, the first opening on Windows and macOS.
 7. **Tools for the computer** (`#tools`): the traduction toolkit, Quai, epub2md.
@@ -61,7 +65,7 @@ releases, the apt repository, PyPI).
 
 E-ink is no longer the frame of the page; it is mentioned on the cards where it matters (Books,
 PageTurn, the ThinkBook tools). An app added to the installer's list gets its card in
-section 2 or 3, in the six languages; any other public project gets a card in the section of its
+section 1 or 2, in the six languages; any other public project gets a card in the section of its
 platform, or a line in section 10.
 
 Reader's Feeds and ePub Magazine Reader are no longer updated: their cards were removed on
@@ -72,7 +76,7 @@ GitHub releases.
 
 `tools/update_versions.py` reads the F-Droid repository (`index-v1.json`) and the GitHub releases
 and rewrites the version numbers and APK links of the `<article class="app">` blocks (the package
-in `<code>` is the key; a `releases/latest` link gives the desktop or release-only version; the desktop version is found by its word, `Desktop`,
+in `data-pkg` is the key; a `releases/latest` link gives the desktop or release-only version; the desktop version is found by its word, `Desktop`,
 `Ordinateur`, `Escritorio`, `Computador` or `Компьютер`, which must stay as it is). The
 `update-versions.yml` workflow runs it every day, by hand (`gh workflow run update-versions.yml`)
 or on `repository_dispatch` (`app-updated`); it commits on `main`, which redeploys GitHub Pages.

@@ -3,7 +3,7 @@
 
 Sources de vérité :
   - le dépôt F-Droid personnel (https://funkypitt.github.io/fdroid-repo/repo/index-v1.json) pour les
-    applications Android, identifiées par le <code>paquet</code> de leur bloc ;
+    applications Android, identifiées par le data-pkg="paquet" de leur bloc ;
   - la dernière release GitHub pour les applications distribuées par release (Clavier Plume, versions Linux).
   - la boutique Google Play : une application dont la fiche publique existe reçoit un bouton
     « Google Play » en tête de ses liens (ajouté une fois, jamais retiré par ce script).
@@ -20,7 +20,7 @@ FDROID_INDEX = "https://funkypitt.github.io/fdroid-repo/repo/index-v1.json"
 PAGES = ["index.html", "fr.html", "de.html", "es.html", "pt.html", "ru.html"]
 BLOCK = re.compile(r'<article class="app"[^>]*>.*?</article>', re.S)   # [^>]* : les articles portent une ancre id=… depuis le 2026-09-21
 META = re.compile(r'<p class="meta">(.*?)</p>', re.S)
-PKG = re.compile(r'<code>([\w.]+)</code>')
+PKG = re.compile(r'<article class="app"[^>]* data-pkg="([\w.]+)"')
 RELEASE_LINK = re.compile(r'github\.com/funkypitt/([\w-]+)/releases/latest')
 APK_HREF = re.compile(r'(fdroid-repo/repo/)[^"]+\.apk')
 DESKTOP_VERSION = re.compile(r'\b(Ordinateur|Desktop|Linux|Escritorio|Computador|Компьютер) v[\w.]+')
@@ -67,7 +67,7 @@ def on_play(pkg, cache={}):
 # des États-Unis (Javana) y répond 404, d'où l'adresse suisse pour elle.
 APP_STORE = "https://apps.apple.com/app/id"
 NOT_IN_US = {"ch.gallaz.javana": "https://apps.apple.com/ch/app/id"}
-APPLE = {                                      # <code>paquet Android</code> de la fiche → identifiant App Store
+APPLE = {                                      # data-pkg de la fiche → identifiant App Store
     "enpleineconscience.lesmeditations": "1059249936",
     "ch.littre.littre_app": "6836676723",
     "com.local2p.games": "6832586736",
@@ -101,7 +101,7 @@ def update_block(block, fdroid):
         return block
     meta = m.group(1)
     new_meta, new_block = meta, block
-    pkg = PKG.search(meta)
+    pkg = PKG.search(block)
     if pkg and pkg.group(1) in fdroid:
         ver, apk = fdroid[pkg.group(1)]
         shown = display(ver)
