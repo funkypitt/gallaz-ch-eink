@@ -64,9 +64,9 @@ def on_play(pkg, cache={}):
 
 
 # L'adresse sans pays mène à la boutique américaine quand on l'ouvre sur un ordinateur : une application absente
-# des États-Unis (Javana) y répond 404, d'où l'adresse suisse pour elle.
+# des États-Unis (Javana, Devine-moi) y répond 404, d'où l'adresse suisse pour elle.
 APP_STORE = "https://apps.apple.com/app/id"
-NOT_IN_US = {"ch.gallaz.javana": "https://apps.apple.com/ch/app/id"}
+NOT_IN_US = {"ch.gallaz.javana": "https://apps.apple.com/ch/app/id", "com.freedomfighter.devinemoi": "https://apps.apple.com/ch/app/id"}
 APPLE = {                                      # data-pkg de la fiche → identifiant App Store
     "enpleineconscience.lesmeditations": "1059249936",
     "ch.littre.littre_app": "6836676723",
