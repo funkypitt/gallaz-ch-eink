@@ -12,7 +12,8 @@ Sources de vérité :
   - l'App Store : une application de la table APPLE reçoit de même un bouton « App Store » le jour où sa
     fiche publique existe (mettre la table à jour pour une nouvelle application iPhone). Celles qui ne sont
     ni sur F-Droid ni en release GitHub (Javana, Les méditations) prennent aussi leur version de là.
-Ne touche qu'aux versions, aux noms de fichiers APK et à ces boutons ; le texte reste tel quel.
+  - RENAME_ON_PLAY : une application qui change de nom en arrivant sur Google Play (Tchitchi → Technophobe's Launcher).
+Ne touche qu'aux versions, aux noms de fichiers APK, à ces boutons et à ces noms ; le texte reste tel quel.
 """
 import difflib, json, os, re, sys, urllib.request
 
@@ -91,6 +92,20 @@ def apple_version(pkg, cache={}):
     return cache[pkg]
 
 
+# Nom pris sur la page le jour où la fiche Google Play devient publique (demande de Pierre, 2026-12-17) :
+# paquet → (nom actuel dans le texte, nouveau nom). L'application « Tchitchi Phone » et les noms de fichiers restent.
+RENAME_ON_PLAY = {
+    "com.freedomfighter.tchitchi": (re.compile(r"Tchitchi(?![\w-]| Phone)"), "Technophobe's Launcher"),
+}
+
+
+def rename_on_play(text):
+    for pkg, (old, new) in RENAME_ON_PLAY.items():
+        if old.search(text) and on_play(pkg):
+            text = old.sub(new, text)
+    return text
+
+
 def display(version_name):
     return version_name.split("-")[0]          # « 0.2.24-magazine » s'affiche « 0.2.24 »
 
@@ -141,7 +156,7 @@ def main():
     changed = False
     for page in PAGES:
         text = open(page, encoding="utf-8").read()
-        new = BLOCK.sub(lambda m: update_block(m.group(0), fdroid), text)
+        new = rename_on_play(BLOCK.sub(lambda m: update_block(m.group(0), fdroid), text))
         if new != text:
             open(page, "w", encoding="utf-8").write(new)
             changed = True
