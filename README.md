@@ -21,7 +21,9 @@ The look (since 2026-12-17): the official Google Play and App Store badges at th
 the developer pages of the two stores; then grids of big app icons, each with a name, one sentence,
 the store buttons (black), and the APK, desktop and source links in small below. No screenshots on the cards: the
 stores have them. Installation instructions are folded (`details.install`). One typeface,
-Atkinson Hyperlegible (Google Fonts); light and dark themes. On a phone, the icon sits beside the
+Atkinson Hyperlegible (Google Fonts); light and dark themes. The four screens at the
+top (`img/hero/`, 440×880) show four different, colourful apps, each leading to its card; the French page has
+its own where the app is translated. On a phone, the icon sits beside the
 words. The markup of a card's links is plain (`a.btn` in `div.links`); `style.css` decides from the
 address which ones are buttons. `tools/simplify.py` (and `tools/restyle.py` before it) are the one-off
 scripts that produced the markup, kept for the record.

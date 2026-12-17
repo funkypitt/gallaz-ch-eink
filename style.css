@@ -130,17 +130,19 @@ header.site nav a.active { color: var(--ink); font-weight: 700; }
   margin: 0;
   padding: 0 0 4.5rem;          /* room for the last phone's step down */
 }
+.phones a { flex: none; border-radius: 16px; }
 .phones img {
+  display: block;
   width: 196px;
   height: auto;
   border-radius: 16px;
   box-shadow: 0 22px 44px -18px var(--shadow), 0 0 0 1px var(--edge);
   background: #000;
 }
-.phones img + img { margin-left: -2.6rem; }
-.phones img:nth-child(2) { transform: translateY(1.5rem); }
-.phones img:nth-child(3) { transform: translateY(3rem); }
-.phones img:nth-child(4) { transform: translateY(4.5rem); }
+.phones a + a { margin-left: -2.6rem; }
+.phones a:nth-child(2) { transform: translateY(1.5rem); }
+.phones a:nth-child(3) { transform: translateY(3rem); }
+.phones a:nth-child(4) { transform: translateY(4.5rem); }
 
 /* ---- the sections of the page, as one row of links ---------------------- */
 
@@ -279,10 +281,10 @@ footer.site a { color: inherit; }
   .phones { padding: .5rem 0 2.5rem; overflow-x: auto; scrollbar-width: none; margin: 0 -1.5rem; padding-left: 1.5rem; }
   .phones::-webkit-scrollbar { display: none; }
   .phones img { width: 150px; }
-  .phones img + img { margin-left: -1.6rem; }
-  .phones img:nth-child(2) { transform: translateY(.8rem); }
-  .phones img:nth-child(3) { transform: translateY(1.6rem); }
-  .phones img:nth-child(4) { transform: translateY(2.4rem); }
+  .phones a + a { margin-left: -1.6rem; }
+  .phones a:nth-child(2) { transform: translateY(.8rem); }
+  .phones a:nth-child(3) { transform: translateY(1.6rem); }
+  .phones a:nth-child(4) { transform: translateY(2.4rem); }
 }
 
 @media (max-width: 760px) {
