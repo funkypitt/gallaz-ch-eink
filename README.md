@@ -37,7 +37,7 @@ Everything public and of use beyond the author's circle, in the six languages, e
 to its GitHub repository and to wherever else it is distributed (the F-Droid repository, GitHub
 releases, the apt repository, PyPI).
 
-1. **Other apps on Google Play** (`#also`): every app outside the Reader's family that is on
+1. **Apps on Google Play and the App Store** (`#also`): every app outside the Reader's family that is on
    Google Play (Le dictionnaire Littré, Funky's 2P Games, Devine-moi, Swiss Bikers and Pedestrians
    Map, Timer for 9Barista, Retreat Timer, Retreat Player, 4 Minutes Breathing, Javana) or about
    to be (Clavier Plume). Javana is the one app here whose source is not published: its card says
