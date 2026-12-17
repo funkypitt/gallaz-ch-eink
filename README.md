@@ -37,12 +37,7 @@ Everything public and of use beyond the author's circle, in the six languages, e
 to its GitHub repository and to wherever else it is distributed (the F-Droid repository, GitHub
 releases, the apt repository, PyPI).
 
-1. **The Reader's family** (`#readers`): only the Reader's apps that are on Google Play or have a
-   desktop version (Launcher, Calendar, Tasks, Notes, Books, Podcasts, Scanner, Recorder, Phone, Mindful Tool,
-   Video Editor, Night Filter). The other Reader's apps have their cards in section 4. (The cards no longer carry
-   Obtainium links since 2026-11-20: `tool/make_catalog.py` of Reader's Installer, which read them
-   here, needs another source before it is run again.)
-2. **Other apps on Google Play** (`#also`): every app outside the Reader's family that is on
+1. **Other apps on Google Play** (`#also`): every app outside the Reader's family that is on
    Google Play (Le dictionnaire Littré, Funky's 2P Games, Devine-moi, Swiss Bikers and Pedestrians
    Map, Timer for 9Barista, Retreat Timer, Retreat Player, 4 Minutes Breathing, Javana) or about
    to be (Clavier Plume). Javana is the one app here whose source is not published: its card says
@@ -51,6 +46,11 @@ releases, the apt repository, PyPI).
    `<span class="btn soon" data-play="package">Soon on Google Play</span>` in place of the Play
    link; `tools/update_versions.py` turns it into the link the day the public Play page answers.
    An app that reaches Play moves here. The old `#meditation` anchor sits before Retreat Timer.
+2. **The Reader's family** (`#readers`): only the Reader's apps that are on Google Play or have a
+   desktop version (Launcher, Calendar, Tasks, Notes, Books, Podcasts, Scanner, Recorder, Phone, Mindful Tool,
+   Video Editor, Night Filter). The other Reader's apps have their cards in section 4. (The cards no longer carry
+   Obtainium links since 2026-11-20: `tool/make_catalog.py` of Reader's Installer, which read them
+   here, needs another source before it is run again.)
 3. **For older people** (`#seniors`): Tchitchi, Tchitchi Phone.
 4. **More Android apps** (`#android`): the apps that are not on Google Play: Retreat Walk, the other
    Reader's apps (Bookshop, Audio Player, Food Log, Detox, Files, Attention,
