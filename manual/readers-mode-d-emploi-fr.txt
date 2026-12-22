@@ -1,6 +1,6 @@
 # Mode d'emploi — Les applications Reader's et les autres applications de gallaz.ch/apps
 
-Édition du 9 décembre 2026 · gallaz.ch/apps
+Édition du 22 décembre 2026 · gallaz.ch/apps
 
 
 <!-- Avant de commencer -->
@@ -7403,6 +7403,108 @@ L'app n'a pas de tuile dans Reader's Launcher, ne reçoit pas de contenu partag�
 **Le widget montre encore le jour d'hier.** Le widget est redessiné une minute après minuit ; sinon, il se met à jour au prochain changement, quand vous quittez l'app, ou dans la demi-heure.
 
 **Une habitude a disparu du widget.** Le widget montre l'habitude choisie sous **sur le widget et dans le rappel**, ou la première de la liste ; après avoir supprimé cette habitude, choisissez-en une autre dans les réglages.
+
+
+# Reader's Poems
+
+*Android 1.1.1 · iOS 1.1.1*
+
+## Ce que c'est
+
+Reader's Poems propose un poème du domaine public à lire chaque jour de l'année en français, anglais, allemand, espagnol, portugais ou russe. Chacune des six langues possède sa propre anthologie indépendante de 365 poèmes complets écrits originellement dans cette langue, ordonnés sur l'année de façon à alterner les époques, les auteurs et les formes poétiques d'un jour à l'autre. Vous pouvez cocher une ou plusieurs langues à la fois, et relire jusqu'aux sept derniers jours passés sans dévoiler les jours à venir.
+
+L'écran ne montre que la date, le poème et son auteur, complété par un widget sobre pour l'écran d'accueil et une tuile intégrée pour Reader's Launcher. L'application n'a ni compte, ni notifications, ni compteurs, ni permission d'accéder au réseau : rien ne quitte le téléphone.
+
+## Premier lancement
+
+L'application ne demande aucune autorisation, aucun compte et aucun réglage préalable. À l'ouverture, elle affiche directement le poème du jour dans la langue du téléphone (ou en anglais si le téléphone utilise une autre langue), dans le thème **papier** (qui évoque une page de livre imprimée) et en police Literata (**serif**).
+
+## Les écrans
+
+### Le poème du jour (et celui d'un jour passé)
+
+En haut de l'écran :
+
+- À gauche, la date du poème affiché (par exemple **21 décembre**). Sur le poème d'aujourd'hui, toucher la date ouvre **jours précédents**. Sur un jour passé, **←** s'affiche devant la date ; le toucher ramène aussitôt au poème d'aujourd'hui.
+- Lorsque deux langues ou plus sont cochées, une bascule discrète (par exemple **en · fr**) apparaît dans l'en-tête ; la langue active est claire et les autres sont atténuées. Toucher le code d'une langue affiche le poème correspondant pour la même date et met à jour les widgets. Lorsqu'une seule langue est cochée, rien ne s'affiche à cet endroit.
+- Un bouton discret **◐**, placé juste à gauche de **⋯**, ouvre directement le choix des **couleurs** (**papier**, **blanc sur noir**, **noir sur blanc** et les huit palettes colorées).
+- À droite, **⋯** ouvre le menu.
+
+Sous cette ligne, la page déroule le titre du poème, son auteur, ses strophes (les vers longs qui passent à la ligne sur un écran étroit portent un retrait suspendu pour ne jamais se confondre avec un nouveau vers), puis le recueil et l'année lorsqu'ils sont attestés par l'édition source. Un appui long sur le texte permet d'en sélectionner et copier un passage.
+
+Lorsque vous consultez l'un des sept derniers jours passés, deux lignes de navigation apparaissent au bas du poème : **jour précédent** (tant que la limite de sept jours n'est pas atteinte) et **jour suivant** (ou **aujourd’hui** pour revenir au jour courant). Sur le poème d'aujourd'hui, rien ne s'ajoute sous le texte.
+
+### Le menu ⋯
+
+| Entrée | Ce qu'elle fait |
+|---|---|
+| **aujourd’hui** | Affichée uniquement depuis un jour passé ; ramène directement au poème du jour. |
+| **partager le texte** | Ouvre le menu de partage du téléphone avec le titre, l'auteur, le poème et sa référence en texte brut. |
+| **partager en PDF** | Compose le poème sur une page A4 blanche (nommée `readers-poems-<auteur>-<titre>.pdf`) et ouvre le menu de partage pour l'envoyer, l'enregistrer ou l'imprimer. |
+| **jours précédents** | Affiche dessous le titre du poème de la veille et ouvre **jours précédents**. |
+| **langues des poèmes** | Affiche dessous la ou les langues retenues et ouvre **langues des poèmes**. |
+| **blanc sur noir**, **noir sur blanc**, **papier**, … | Passe au thème de couleurs suivant ; la ligne nomme celui que vous obtiendrez, au-dessus de **couleurs**. |
+| **réglages** | Ouvre **réglages**. |
+
+### jours précédents
+
+Liste **aujourd’hui**, **hier** et les six jours précédents (huit jours en tout : aujourd'hui et les sept derniers jours passés). Chaque ligne indique le titre du poème au-dessus du jour et de l'auteur. Touchez une ligne pour lire ce poème. Si plusieurs langues sont cochées, la bascule (**en · fr**) reste présente en haut à droite pour parcourir la semaine écoulée dans chaque langue retenue. **←** ramène au poème.
+
+### langues des poèmes
+
+Liste les six anthologies : **English**, **français**, **Deutsch**, **español**, **português** et **русский**. Les langues cochées sont précédées de **✓**. Touchez une langue pour l'activer ou la retirer ; au moins une langue reste toujours cochée. **←** ramène à l'écran précédent.
+
+## Comment faire
+
+### Lire chaque jour le poème dans plusieurs langues
+
+1. Touchez **⋯** en haut à droite, puis **langues des poèmes**.
+2. Touchez chacune des langues souhaitées (par exemple **français** et **English**) afin que **✓** s'affiche devant elles.
+3. Touchez **←** pour revenir au poème.
+4. Touchez **fr** ou **en** en haut de la page pour passer d'une langue à l'autre.
+
+### Relire un poème manqué au cours des sept derniers jours
+
+1. Touchez la date en haut à gauche (ou **⋯**, puis **jours précédents**).
+2. Touchez **hier** ou l'une des dates précédentes de la liste.
+3. Touchez **←** à côté de la date en haut à gauche (ou **aujourd’hui** au bas de la page de la veille) pour revenir au poème du jour.
+
+### Partager ou imprimer le poème en texte ou en PDF
+
+1. Ouvrez le poème souhaité.
+2. Touchez **⋯** en haut à droite.
+3. Touchez **partager le texte** pour envoyer le texte brut, ou **partager en PDF** pour générer un PDF A4 composé en Literata et l'envoyer, l'enregistrer ou l'imprimer.
+
+## Réglages
+
+Ouvrez **⋯**, puis **réglages** :
+
+| Réglage | Choix | Défaut |
+|---|---|---|
+| **langues des poèmes** | Une ou plusieurs parmi **English**, **français**, **Deutsch**, **español**, **português**, **русский** | Langue du téléphone (ou **English**) |
+| **couleurs** | **papier**, **blanc sur noir**, **noir sur blanc**, **lavande**, **sauge**, **nordique**, **terracotta**, **coquette**, **militante**, **torride**, **nature** | **papier** |
+| **police** | **serif** (Literata), **sans** (Roboto Light), **mono** (Roboto Mono) | **serif** |
+| **taille du texte** | **petit**, **moyen**, **grand** | **moyen** |
+
+## Vos données
+
+Les 2 190 poèmes et les polices sont embarqués dans l'application. Seuls vos quatre réglages d'affichage (langues retenues, couleurs, police et taille du texte) sont enregistrés localement sur l'appareil. Lorsque vous touchez **partager en PDF**, un fichier PDF temporaire est créé dans le cache local afin d'être transmis à l'application choisie dans le menu de partage. Aucune donnée ne transite par le réseau ; désinstaller l'application efface ses réglages et son cache.
+
+## Avec les autres apps
+
+- **Widget d'écran d'accueil standard (poème du jour)** : disponible dans n'importe quel lanceur Android ainsi que sur l'écran d'accueil et l'écran verrouillé d'iOS. Il affiche le titre du poème du jour au-dessus de son auteur (dans la langue active et le thème choisi sur Android) et ouvre directement Reader's Poems sur le poème du jour lorsqu'on le touche. Il se met à jour après minuit et à chaque changement de langue ou de thème.
+- **Tuile Reader's Launcher** : dans Reader's Launcher, ouvrez le menu d'accueil, choisissez **ajouter un widget**, puis **poème du jour**. La tuile à deux lignes affiche le titre et l'auteur du poème du jour et ouvre Reader's Poems au toucher.
+- **Reader's Notes** : **partager le texte** permet d'envoyer un poème directement dans Reader's Notes via le menu de partage Android.
+
+## Limites
+
+- Seuls aujourd'hui et les sept derniers jours passés sont consultables ; les jours plus anciens et les jours futurs ne sont pas accessibles, et il n'y a pas de moteur de recherche dans les anthologies.
+- Pour rester fidèles au domaine public mondial (auteurs décédés au plus tard en 1945, textes imprimés au plus tard en 1930) et au format de lecture quotidienne (poèmes complets jusqu'à 140 vers, avec pour unique exception monumentale les *Coplas* intégrales de Jorge Manrique en espagnol), les grands poèmes au long cours ainsi que les leçons établies après 1930 (par exemple certains vers postérieurs à l'édition de 1920 de Wilfred Owen ou aux éditions 1890–1896 d'Emily Dickinson) ne figurent pas dans le corpus.
+- Les années bissextiles, le 29 février reprend le poème du 28 février afin que chaque date du calendrier conserve le même poème tous les ans.
+
+## Messages et problèmes
+
+L'application n'affiche aucun message d'erreur ni d'alerte réseau puisque tout fonctionne hors ligne. Si un widget affiche encore le titre de la veille juste après un changement manuel d'horloge, ouvrir puis quitter l'application rafraîchit aussitôt le widget et la tuile de Reader's Launcher.
 
 
 
