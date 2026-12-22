@@ -1,6 +1,6 @@
 # User manual — The Reader's apps and the other apps of gallaz.ch/apps
 
-Edition of 9 December 2026 · gallaz.ch/apps
+Edition of 22 December 2026 · gallaz.ch/apps
 
 
 <!-- Before you start -->
@@ -7402,6 +7402,107 @@ The app has no tile in Reader's Launcher, does not receive shared content and op
 **The widget still shows yesterday's day.** The widget is redrawn one minute after midnight; otherwise it catches up at the next change, when you leave the app, or within half an hour.
 
 **A habit disappeared from the widget.** The widget shows the habit chosen under **on the widget and in the reminder**, or the first of the list; after deleting that habit, choose another in the settings.
+
+
+# Reader's Poems
+
+*Android 1.1.0 · iOS 1.1.0*
+
+## What it is
+
+Reader's Poems offers one public-domain poem to read each day of the year in English, French, German, Spanish, Portuguese or Russian. Each of the six languages has its own independent anthology of 365 complete poems written originally in that language, arranged across the calendar so historical eras, authors and poetic forms alternate from one day to the next. One or several poem languages can be ticked at the same time, and up to the last seven past days remain available to reread without unveiling upcoming days.
+
+The interface holds only the date, the poem and its author, accompanied by a quiet home-screen widget and a built-in tile for Reader's Launcher. The app has no account, no notifications, no streaks and no permission to use the network: nothing leaves the phone.
+
+## First start
+
+The app asks for no permission, no account and no setup. On launch it opens straight onto today's poem in the language matching your phone (or English if your phone uses another language), in the **paper** book-page theme, set in the Literata serif face.
+
+## The screens
+
+### Today's poem (and a past day's poem)
+
+At the top of the screen:
+
+- On the left, the date of the displayed poem (for example **21 December**). When you are viewing today's poem, tapping the date opens **previous days**. When you are viewing a past day, **←** appears next to the date; tapping it returns immediately to today's poem.
+- When two or more poem languages are selected, a quiet language switcher (for example **en · fr**) sits in the header; the active language is bright and the others are dimmed. Tapping a two-letter language code switches the page and the widgets to that language's poem for the same date. When only one language is selected, nothing is shown there.
+- A discreet **◐** button just to the left of **⋯** opens **colours** directly so you can switch between **paper**, **white on black**, **black on white** and the eight colour palettes.
+- On the right, **⋯** opens the menu.
+
+Below the top line, the page scrolls vertically through the poem's title, its author, its stanzas (long verses that wrap on narrow screens carry a hanging indent so they do not read as new verse lines), and the collection and year when recorded. Press and hold on the poem text to select and copy a passage.
+
+When you are viewing one of the last seven past days rather than today, two navigation rows appear below the poem: **previous day** (shown as long as you have not reached seven days back) and **next day** (or **today** when stepping back onto the current day). On today's poem itself, no navigation row is shown below the text.
+
+### The ⋯ menu
+
+| Entry | What it does |
+|---|---|
+| **today** | Shown only when viewing a past day; returns straight to today's poem. |
+| **share text** | Opens the system share sheet with the poem's title, author, verses and collection/year as plain text. |
+| **share as PDF** | Typesets the poem on an A4 white page (named `readers-poems-<author>-<title>.pdf`) and opens the system share sheet to send, print or save it. |
+| **previous days** | Shows yesterday's poem title underneath and opens **previous days**. |
+| **poem languages** | Shows the currently selected language(s) underneath and opens **poem languages**. |
+| **white on black**, **black on white**, **paper**, … | Moves to the next colour theme; the entry names the colours you will get, over **colours**. |
+| **settings** | Opens **settings**. |
+
+### previous days
+
+Lists **today**, **yesterday** and the preceding six days (eight days in all: today plus the last seven past days). Each row shows that day's poem title over the day and author. Tap any row to read that day's poem. If two or more poem languages are selected, the same language codes (**en · fr**) appear in the header so you can browse the past week in each selected language. **←** returns to the poem page.
+
+### poem languages
+
+Lists the six anthologies: **English**, **français**, **Deutsch**, **español**, **português** and **русский**. Selected languages carry **✓** in front of their name. Tap any language to add or remove it; at least one language always stays selected. **←** returns to the previous screen.
+
+## How to
+
+### Read poems in more than one language each day
+
+1. Tap **⋯** at the top right, then **poem languages**.
+2. Tap each language you want to read (for example **English** and **français**) so **✓** appears beside them.
+3. Tap **←** to return to the poem.
+4. Tap **en** or **fr** in the top bar to switch between today's poems in your chosen languages.
+
+### Reread a poem from earlier in the week
+
+1. Tap the date at the top left (or tap **⋯**, then **previous days**).
+2. Tap **yesterday** or one of the earlier dates listed.
+3. Tap **←** beside the date at the top left (or **today** at the bottom of yesterday's page) to come back to today.
+
+### Share or print a poem as text or PDF
+
+1. Open the poem you want to share.
+2. Tap **⋯** at the top right.
+3. Tap **share text** to send the plain text, or **share as PDF** to generate an A4 PDF and send, save or print it through your device's share menu.
+
+## Settings
+
+Open **⋯**, then **settings**:
+
+| Setting | Choices | Default |
+|---|---|---|
+| **poem languages** | One or more of **English**, **français**, **Deutsch**, **español**, **português**, **русский** | Your phone's language (or **English**) |
+| **colours** | **paper**, **white on black**, **black on white**, **lavender**, **sage**, **nordic**, **terracotta**, **coquette**, **militant**, **torrid**, **nature** | **paper** |
+| **font** | **serif** (Literata), **sans** (Roboto Light), **mono** (Roboto Mono) | **serif** |
+| **text size** | **small**, **medium**, **large** | **medium** |
+
+## Your data
+
+All 2,190 poems and the fonts travel inside the app. Only your four display preferences (selected poem languages, colours, font and text size) are stored locally on the phone. When you tap **share as PDF**, a temporary PDF copy is written to the app's local cache so the share sheet can hand it to the app you choose. Nothing goes over the network; uninstalling the app removes its local settings and cache.
+
+## With the other apps
+
+- **Standard home-screen widget (poem of the day)**: available in any Android launcher and on the iPhone home screen and lock screen. It displays today's poem title over its author (in your active poem language and colour theme on Android) and opens Reader's Poems directly on today's poem when tapped. It refreshes automatically after midnight and whenever you change the active poem language or theme.
+- **Reader's Launcher tile**: in Reader's Launcher, open the home menu, choose **add a widget**, then **poem of the day**. The two-line tile shows today's poem title and author and opens Reader's Poems on tap.
+- **Reader's Notes**: **share text** can send a poem directly to Reader's Notes through the Android share sheet.
+
+## Limits
+
+- Only today and the last seven past days can be consulted; older days and future days are not shown, and there is no full-text search across the anthology.
+- On leap years, 29 February shows the poem of 28 February so every other calendar date keeps the same poem each year.
+
+## Messages and problems
+
+The app displays no error dialogs or network warnings because everything runs offline from its bundled anthologies. If a home-screen widget still shows yesterday's title right after a manual clock change, opening and closing the app refreshes both the widget and the Reader's Launcher tile immediately.
 
 
 
