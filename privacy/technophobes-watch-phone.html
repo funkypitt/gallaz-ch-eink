@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy — Technophobe’s Watch Phone — gallaz.ch</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;700&family=Atkinson+Hyperlegible+Mono&display=swap">
+<link rel="stylesheet" href="../style.css">
+<style>
+  article.policy { max-width: 44rem; margin: 2.5rem auto 4rem; padding: 0 1.25rem; line-height: 1.65; }
+  article.policy h1 { margin-bottom: 0.25rem; }
+  article.policy .updated { opacity: 0.72; margin-top: 0; margin-bottom: 2rem; }
+  article.policy h2 { margin-top: 2rem; margin-bottom: 0.5rem; font-size: 1.2rem; }
+  article.policy ul { padding-left: 1.25rem; }
+  article.policy li { margin-bottom: 0.45rem; }
+</style>
+</head>
+<body>
+<main>
+<header class="site">
+  <p class="title"><a href="../index.html">gallaz.ch/apps</a></p>
+</header>
+
+<article class="policy">
+  <h1>Privacy policy — Technophobe’s Watch Phone</h1>
+  <p class="updated">Last updated: 22 December 2026</p>
+
+  <p>Technophobe’s Watch Phone (<code>com.freedomfighter.tchitchi.montre</code>, shown on the watch as “Tchitchi Watch”) is published by Pierre Gallaz. It is a phone app for older people on a Wear OS watch that has its own line: a few people on large tiles, incoming calls in large type, and missed calls. It is free, has no ads, no account and no tracking.</p>
+
+  <h2>Data the app collects</h2>
+  <p>None. The app does not collect, share or transmit any personal data to its publisher or to any third party, and it contains no analytics, advertising or crash-reporting library.</p>
+
+  <h2>Network use</h2>
+  <p>None. The app does not have the permission to use the internet. Calls are carried by the watch’s own telephone service, as with any phone app.</p>
+
+  <h2>How permissions are used on the watch</h2>
+  <ul>
+    <li><strong>Default Phone role &amp; In-Call service</strong> (<code>CALL_PHONE</code>, <code>MANAGE_OWN_CALLS</code>, foreground service of type <code>phoneCall</code>): once you choose the app as the watch’s phone app in Android’s own prompt, it places, receives and ends calls, shows them on the whole screen and keeps the call’s notification while the watch shows something else.</li>
+    <li><strong>Call log</strong> (<code>READ_CALL_LOG</code>): requested and used only while the app is the watch’s default phone app, to show the missed and refused calls of the last two days with a “Call back” button. If another app becomes the phone app, the call log is no longer read. The app never changes the call log.</li>
+    <li><strong>Contacts</strong> (<code>READ_CONTACTS</code>): to show the people you chose (or your favourites) as tiles, and to show who is calling.</li>
+    <li><strong>Notifications &amp; full-screen notifications</strong> (<code>POST_NOTIFICATIONS</code>, <code>USE_FULL_SCREEN_INTENT</code>): to light the watch and show an incoming call on the whole screen, and to keep the way back to a call in progress.</li>
+    <li><strong>“Do not disturb” access</strong> (<code>ACCESS_NOTIFICATION_POLICY</code>, optional, granted by you): to turn “Do not disturb” off so that a call can be heard. Without it, the app only tells you on its front page that the ring is off.</li>
+  </ul>
+  <p>The app also sets the watch’s ring volume and the volume of each call to their loudest, so that a call is not missed because a volume was left low.</p>
+
+  <h2>Data kept on the watch</h2>
+  <p>The list of people you chose (name and number) and which missed calls you have marked as seen are stored in the app’s private storage, left out of backups, and removed when the app is uninstalled.</p>
+
+  <h2>Children</h2>
+  <p>The app is not directed at children and collects no data from anyone.</p>
+
+  <h2>Contact</h2>
+  <p>Pierre Gallaz — <a href="mailto:pierregallaz@gmail.com">pierregallaz@gmail.com</a></p>
+</article>
+</main>
+</body>
+</html>
