@@ -76,6 +76,7 @@ APPLE = {                                      # data-pkg de la fiche → identi
     "ch.gallaz.javana": "6845996227",
     "com.freedomfighter.baristatimer": "6836684242",
     "com.freedomfighter.boxbreathing": "6832586594",
+    "com.freedomfighter.readerspoems": "6851756713",
 }
 PLAY_BTN = re.compile(r'( *)<a class="btn" href="https://play\.google\.com/[^"]+">Google Play</a>\n')
 
